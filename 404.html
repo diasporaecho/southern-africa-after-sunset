@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Off the map · Southern Africa After Sunset</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#fff8e9;background:linear-gradient(155deg,#07272d,#13575d);text-align:center;display:grid;place-items:center;min-height:100vh;padding:32px;font:1.1rem/1.6 system-ui,sans-serif}
+p:first-of-type{color:#ffca71;font-weight:700;letter-spacing:.15em;text-transform:uppercase;font-size:.8rem}
+h1{font:normal clamp(2.9rem,7vw,5.2rem)/1 Georgia,serif;letter-spacing:-.045em;margin:.4em 0}
+a{background:#ffca71;display:inline-block;color:#092b30;border-radius:2em;text-decoration:none;font-weight:bold;padding:.82em 1.4em;margin-top:1.2rem}
+a:focus,a:hover{outline:3px solid white;outline-offset:4px}
+</style>
+</head>
+<body>
+<main>
+<svg width="76" height="66" viewBox="0 0 48 38" aria-hidden="true"><path fill="#ffca71" d="M8 22a16 16 0 0132 0Z"/><path d="M2 26h44M9 31h30M18 36h12M24 1v2M9 7l2 2M39 7l-2 2M2 16l2 .6M46 16l-2 .6" stroke="#ffca71" stroke-width="2"/></svg>
+<p>After Sunset · 404</p>
+<h1>A little off the map</h1>
+<p>That page is missing. Come back to the journey.</p>
+<a id="back" href="./index.html">Return to the journal</a>
+</main>
+<script>
+const path=location.pathname.split('/').filter(Boolean);
+const home=location.hostname.endsWith('.github.io')&&path.length>1?'/'+path[0]+'/':'/';
+if(location.protocol!=='file:') document.getElementById('back').href=home;
+</script>
+</body></html>
