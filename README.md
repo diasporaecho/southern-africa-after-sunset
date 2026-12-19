@@ -1,21 +1,13 @@
 # Southern Africa After Sunset
 
+[Open Anthony’s travel journal](https://diasporaecho.github.io/southern-africa-after-sunset/)
+
 A travel journal for family and friends • December 2026 to January 2027
 
-[Open the illustrated itinerary](https://diasporaecho.github.io/southern-africa-after-sunset/)
+Start in Johannesburg, visit Victoria Falls with day trips to Livingstone and Chobe, then fly to Cape Town.
 
-[Open the current route: Jozi → Mauritius → Cape Town → Victoria Falls → Chobe → Jozi](https://diasporaecho.github.io/southern-africa-after-sunset/route/)
+Swipe through the five cover scenes, explore the itinerary and hear the four original instrumentals. The dotted line on the map marks a proposed visit to Mauritius. **Print itinerary** opens all the destination notes for paper review.
 
-Start in Johannesburg for New Year’s Eve, see Victoria Falls from both sides, and explore the Chobe River and the Okavango Delta. The dotted line marks a possible trip to Mauritius.
+The preview scenes are AI-generated. Some details are kept private for safety.
 
-## Inside the journal
-
-- Tap a stop on the map for a story, a local food or culture highlight and a photo idea.
-- Open the illustrated postcards or listen to one of four original loops on After Sunset Radio.
-- Use **Print itinerary** for an expanded route with room to jot down notes.
-
-Some details are kept private for safety.
-
-## Files
-
-The home page is a self-contained HTML file. It works offline when saved and opened in a browser. The [editable source archive](./Southern-Africa-After-Sunset-GitHub.zip) includes the equivalent multi-file website with separate styles, JavaScript, trip data, artwork and font licenses. To use that version, extract its contents into the root of the site and follow its README.
+The home page is self-contained. The [editable edition](./Southern-Africa-After-Sunset-GitHub.zip) includes the separate styles, scripts, trip data, image files and font licenses.
