@@ -44,6 +44,7 @@ h2 small{display:block;font-family:"Space Mono",monospace;font-weight:400;font-s
 .panel{background:var(--glass);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 #map{height:420px;border-radius:18px;overflow:hidden}
 .leaflet-container{background:#121110;font-family:Inter,sans-serif}
+.osm-dark{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9)}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#16130f;color:var(--bone);border:1px solid var(--line)}
 .leaflet-popup-content b{font-family:Fraunces,serif;font-size:16px;color:var(--brass)}
 .legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-family:"Space Mono",monospace;font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
@@ -169,9 +170,14 @@ footer .mono{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1
     {n:"Chobe",c:[-17.80,25.15],t:"River day trip from the Falls"}
   ];
   var map=L.map('map',{scrollWheelZoom:false,attributionControl:true});
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
-    maxZoom:10,attribution:'&copy; OpenStreetMap contributors &copy; CARTO'
-  }).addTo(map);
+  // Esri dark canvas (no API key); falls back to OpenStreetMap if it fails
+  var esri='https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}';
+  var base=L.tileLayer(esri,{maxZoom:10,attribution:'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors'}).addTo(map);
+  var errs=0,swapped=false;
+  base.on('tileerror',function(){
+    if(swapped||++errs<4)return;swapped=true;map.removeLayer(base);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:10,attribution:'&copy; OpenStreetMap contributors',className:'osm-dark'}).addTo(map);
+  });
   var flight={color:'#E9861A',weight:2,opacity:.9};
   var road={color:'#F0E6D2',weight:2,opacity:.8,dashArray:'6 6'};
   var J=stops[0].c,M=stops[1].c,C=stops[2].c,V=stops[3].c,B=stops[4].c;
