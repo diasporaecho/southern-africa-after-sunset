@@ -1,15 +1,15 @@
 # Southern Africa After Sunset
 
-[Open Anthony’s travel journal](https://diasporaecho.github.io/southern-africa-after-sunset/)
+[Open Anthony’s travel journal](https://diasporaecho.github.io/southern-africa-after-sunset/) · [Open the route page](https://diasporaecho.github.io/southern-africa-after-sunset/route/)
 
-A travel journal for family and friends • December 2026 to January 2027
+**December 2026 – January 2027**
 
-[Open the current route: Jozi → Mauritius → Cape Town → Victoria Falls → Chobe → Jozi](https://diasporaecho.github.io/southern-africa-after-sunset/route/)
+The journey starts in Johannesburg, South Africa, then heads to Mauritius and back to Cape Town. From Victoria Falls in Zimbabwe, two separate day trips lead to Livingstone in Zambia and Chobe in Botswana. The journey ends back in Johannesburg.
 
-The home page tells a different version of the journey. It starts in Johannesburg, continues to Victoria Falls with day trips to Livingstone and Chobe, then heads to Cape Town.
+- Tap a country on the cover to read the story. The two South African stories link to each other.
+- Choose a numbered map stop to see the plan. **Print itinerary** opens all six sets of notes with space for handwriting.
+- Enlarge a gallery image, swipe through the six scenes or listen to the four original instrumentals.
 
-Swipe through the five cover scenes, explore the itinerary and hear the four original instrumentals. The dotted line on the map marks a proposed visit to Mauritius. **Print itinerary** opens all the destination notes for paper review.
+The cover and gallery are AI-generated illustrations. Some details are kept private for safety.
 
-The preview scenes are AI-generated. Some details are kept private for safety.
-
-The home page is self-contained. The [editable edition](./Southern-Africa-After-Sunset-GitHub.zip) includes the separate styles, scripts, trip data, image files and font licenses.
+The [editable edition](./Southern-Africa-After-Sunset-GitHub.zip) includes the individual site files, data, artwork and font licenses. The main journal is also available as a single HTML file that works offline.
