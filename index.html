@@ -34,7 +34,7 @@ img{display:block;width:100%;object-fit:cover}
 .icon{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;flex-shrink:0}
 .frame{width:min(90.5%,90rem);margin:auto}
 .skip{position:fixed;left:-150%;top:10px;background:white;padding:1rem;z-index:10}.skip:focus{left:10px}
-header,nav,nav button,figcaption,.switch,.invite,.countdown,#count,.heading,.action,.legend,footer,.toolbar,.pager,.track,.base{display:flex;align-items:center}
+header,nav,nav button,figcaption,.switch,.invite,.countdown,#count,.heading,.action,.legend,footer,.toolbar,.pager,.base{display:flex;align-items:center}
 header,figcaption,.invite,.heading,footer,.toolbar,.pager{justify-content:space-between}
 h1,h2,h3,.signature{font:400 1em/1.05 var(--display);color:var(--deep);letter-spacing:-.045em}
 #hero,.crop{display:block;overflow:hidden;cursor:zoom-in;width:100%;background:#e7eef1;touch-action:pan-y pinch-zoom}
@@ -50,7 +50,7 @@ h2 em{font-weight:400}
 .action{position:relative;gap:.64rem;align-self:flex-end;padding:.6rem 0;font-size:.96rem}
 #countries,.lede,.mapcaption{color:#4b423e;line-height:1.72;font-size:1.04rem}
 #countries,.lede{margin-top:1.2rem;max-width:63ch}
-.route-layout,.twocol{display:grid;grid-template-columns:1.24fr 1fr;gap:5.7%;align-items:start;margin-top:2.8rem}
+.route-layout{display:grid;grid-template-columns:1.24fr 1fr;gap:5.7%;align-items:start;margin-top:2.8rem}
 .mapcol{position:sticky;top:1.8rem}
 .atlas{background:#e7ebe8}
 .map{display:block;width:100%;height:auto}
@@ -92,15 +92,6 @@ article h3,#sharebox h3{font-size:clamp(2rem,3.24vw,3.8rem);line-height:1.14}
 article>div>p:last-child{margin-top:1.3rem;font:clamp(1.17rem,1.55vw,1.42rem)/1.58 var(--reading)}
 #tiles{margin-top:2.4rem;display:grid;gap:1.1rem;grid-template-columns:repeat(5,1fr);align-items:start}
 .tile .crop{aspect-ratio:.8}.tile span{display:block;font:1.16rem var(--reading);margin-top:.7rem}
-.twocol{grid-template-columns:1fr 1fr;margin:0;gap:8%}
-#music h2 em{display:block}#music .lede{max-width:43ch}.track{width:100%;gap:1.3rem;padding:1.4rem 0;font:1.6rem var(--reading);border-bottom:1px solid var(--line)}
-.track:first-child{border-top:1px solid var(--line)}
-.track small{display:block;font:400 .96rem/1.5 Sans,sans-serif;color:var(--quiet);margin-top:.4rem}
-.track>.icon{margin-left:auto;visibility:hidden}.track[aria-pressed=true]>.icon{visibility:visible}
-.round{flex:none;border:1px solid var(--deep);width:42px;height:42px;display:grid;place-items:center;border-radius:50%;color:var(--deep)}
-.round .icon{width:15px;height:15px}
-.track[aria-pressed=true] .round{background:var(--deep);color:var(--paper)}
-#audioStatus{margin-top:1.1rem;color:var(--deep);font-weight:700}
 #family{text-align:center}
 blockquote{max-width:39ch;margin:1.4rem auto;font:clamp(1.6rem,2.66vw,2.95rem)/1.42 var(--reading);letter-spacing:-.025em}
 .signature{font-size:clamp(2rem,3.5vw,3.2rem);font-style:italic;line-height:1.4}
@@ -135,7 +126,6 @@ body:has(dialog[open]){overflow:hidden}
  .countdown{gap:.4rem;align-items:end;flex-direction:column}
  #tiles{grid-template-columns:repeat(6,1fr);row-gap:1.5rem}.tile{grid-column:span 2}.tile:nth-child(-n+2){grid-column:span 3}
  .tile:nth-child(-n+2) .crop{aspect-ratio:1.26}
- .twocol{grid-template-columns:1fr;gap:1.6rem}#music h2 em{display:inline}#music .lede{max-width:55ch}
 }
 @media(max-width:680px){
  
@@ -160,7 +150,6 @@ body:has(dialog[open]){overflow:hidden}
  .tile,.tile:nth-child(-n+2){grid-column:span 1}.tile:first-child{grid-column:span 2}
  .tile:first-child .crop{aspect-ratio:1.7}.tile:nth-child(2) .crop{aspect-ratio:.8}
  .tile span{font-size:1.05rem}
- .track{padding:1.15rem 0;gap:1rem;font-size:1.35rem}.track small{font-size:.91rem}.track>.icon{display:none}
  footer{font-size:.85rem;align-items:baseline}dialog{padding:.4rem .92rem .8rem}
  #toast{width:max-content;max-width:92%}
 }
@@ -168,7 +157,7 @@ body:has(dialog[open]){overflow:hidden}
 @page{margin:15mm}
 @media print{
  body{color:black;background:white;font-size:10.7pt}
- header,nav,.skip,.invite,figure,.action,.atlas,#features,#gallery,#music,#family,footer,.plus,dialog,#toast{display:none!important}
+ header,nav,.skip,.invite,figure,.action,.atlas,#features,#gallery,#postcards,#family,footer,.plus,dialog,#toast{display:none!important}
  .frame{width:100%;margin:0}.nameplate{padding:0 0 1rem}
  h1,h1 em{font-size:24pt}h1 em{display:inline}.nameplate p{font-size:10pt;margin-top:1rem}
  #journey{margin:0;padding:.75rem 0 0}.heading h2{font-size:22pt}.heading .over{display:none}
@@ -222,12 +211,10 @@ header#top>*{pointer-events:auto}
 .explore:hover{color:white}
 .explore svg{width:1em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
 .explore:hover svg{transform:translateY(4px)}
-.interlude{background:#042a42;color:white}
-.interlude .frame,#quickplay{display:flex;align-items:center}
-.interlude .frame{justify-content:space-between;gap:1rem;padding:1.45rem 0}
-#quickplay{color:white;gap:15px;font:1.28rem var(--reading)}
-#quickplay .round{height:40px;width:40px;color:white;border-color:#f6fcfdad}
-#quickplay:hover .round,#quickplay[aria-pressed=true] .round{color:var(--deep);background:white}
+.countbar{background:#042a42;color:white}
+.countbar .frame,#makepost{display:flex;align-items:center}
+.countbar .frame{justify-content:space-between;gap:1rem;padding:1.45rem 0}
+#makepost{color:white;gap:15px;font:1.28rem var(--reading)}
 .countdown{display:flex;align-items:center;gap:1.25rem}
 #phase{font-size:.73rem;letter-spacing:.16em;font-weight:500;color:#c3e2ea}
 #count{display:flex;align-items:center;gap:.94rem;color:#dbedf1;font:400 .84rem Sans,sans-serif}
@@ -289,7 +276,7 @@ dialog::backdrop{background:#031e31ec}
  .nameplate{top:7.9%}
 }
 @media(max-width:850px){
- #quickplay{font-size:1.1rem}
+ #makepost{font-size:1.1rem}
  .countdown{align-items:end;flex-direction:column;gap:.3rem}
  .shore{width:76vw}
  .shore a span{font-size:.92rem}
@@ -308,10 +295,10 @@ dialog::backdrop{background:#031e31ec}
  .shore a:nth-of-type(1) span{left:4px}
  .shore a:nth-of-type(5) span{left:-3px}
  .explore{font-size:1.1rem}
- .interlude .frame{flex-direction:column;align-items:stretch;padding:1.4rem 0;gap:1.3rem}
+ .countbar .frame{flex-direction:column;align-items:stretch;padding:1.4rem 0;gap:1.3rem}
  .countdown{order:-1;flex-direction:column;align-items:center;gap:.45rem;padding:0 0 1.2rem;border-bottom:1px solid #ffffff40}
  #count{gap:.25rem;width:100%;max-width:390px}
- #quickplay{margin:auto}
+ #makepost{margin:auto}
  h2{font-size:clamp(2.45rem,10.8vw,4rem)}
  .chapter{padding-block:48px}
  #stories{gap:3.1rem;margin-top:2.1rem}
@@ -346,7 +333,7 @@ dialog::backdrop{background:#031e31ec}
  .nameplate h1{font:23pt var(--display);letter-spacing:0}
  .nameplate h1 span{display:inline}
  .nameplate p{margin:8pt 0 10pt}
- .opening:after,.opening picture,.compass,.interlude,.readmore,.summary{display:none!important}
+ .opening:after,.opening picture,.compass,.countbar,.readmore,.summary{display:none!important}
  #journey{padding:0}
  .choose,.stop:first-child .choose{display:flex}
 }
@@ -369,6 +356,87 @@ dialog::backdrop{background:#031e31ec}
  .shore a:nth-of-type(1) span{left:10px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::after,*::before{transition:none!important}}
+/* Family photo requests */
+#postcards{background:#e6f2f4;color:var(--navy);padding:clamp(60px,6.4vw,114px) 0;outline:none}
+#postcards+section{border:0}
+.sr-only{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.dispatch{display:grid;grid-template-columns:minmax(0, .81fr) minmax(0,1.12fr);grid-template-rows:auto auto 1fr;gap:0 7%;grid-template-areas:"pitch art" "choice art" "write art"}
+.pitch{grid-area:pitch}
+.pitch h2{font-size:clamp(3rem,5.2vw,5rem);line-height:1.01;letter-spacing:-.055em}
+.pitch h2 em{display:block}
+.pitch .lede{max-width:40ch;line-height:1.55;font-size:1.08rem;color:#173b52}
+.postart{grid-area:art;align-self:center;min-width:0;position:relative;z-index:0;transform:rotate(1.7deg);margin:3.4% 1% 3.4% 1.4%}
+.postart:before{content:"";position:absolute;inset:0;transform:rotate(-5deg) translate(-.7%,.4%);background:#fcfaf0;box-shadow:0 5px 16px #16344420;z-index:-1}
+#card{display:block;width:100%;height:auto;aspect-ratio:1600/1240;background:#fffcf4;box-shadow:0 16px 32px #11334126,0 1px 3px #00344416;touch-action:pan-y pinch-zoom}
+.selection{grid-area:choice;margin:1.55rem 0 .8rem}
+.strip-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:12px;font-size:1.06rem;font-weight:700;line-height:1.4}
+#shotNumber{font-size:.84rem;font-weight:400;color:#365a6a;font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:.05em}
+#stamps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(7px,.82vw,13px)}
+#stamps button{position:relative;display:block;width:100%;min-width:0;min-height:44px;aspect-ratio:1.22;transition:transform 230ms ease}
+#stamps img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+#stamps .flight{object-position:68% 50%}
+#stamps button[aria-pressed=true]{outline:2px solid #07586f;outline-offset:3px}
+#stamps button:focus-visible{box-shadow:0 0 0 5px var(--paper),0 0 0 8px var(--navy)}
+#stamps button:hover{transform:translateY(-3px)}
+.compose{grid-area:write}
+.options,.sendrow,.options button,.sendrow button,#fromalbum{display:flex;align-items:center}
+.options,.sendrow{gap:1.45rem}
+.options button,.sendrow button,#fromalbum{gap:.48rem;min-height:44px;justify-content:center;transition:background .2s,color .2s}
+.options button{font-size:.97rem;color:#07576e}
+.options button:hover{text-decoration:underline;text-underline-offset:4px}
+.options .icon,.sendrow .icon,#fromalbum .icon{width:19px;height:19px;stroke-width:1.7}
+#own{margin:.6rem 0}
+#own label{display:block;font-size:.92rem;font-weight:bold;margin-bottom:.45rem}
+#request{width:100%;border:1px solid #799eab;resize:vertical;font:1rem/1.5 Sans,sans-serif;display:block;background:#ffffffeb;color:var(--navy);padding:.7rem .85rem;border-radius:0}
+#own>div{display:flex;justify-content:space-between;gap:.5rem;font-size:.84rem;color:#345661;margin-top:.4rem}
+.sendrow{gap:.8rem;margin-top:.85rem}
+.sendrow button{padding:.76rem 1.05rem;border:1px solid var(--deep);font:500 1rem/1.3 Sans,sans-serif;color:var(--deep);min-height:50px}
+.sendrow button:first-child{color:white;background:var(--deep)}
+.sendrow button:not(:disabled):hover{background:#05687b;color:white;border-color:#05687b}
+.sendrow button:disabled{opacity:.57;cursor:initial}
+#mailstatus{font-size:.92rem;color:#1d5160;line-height:1.5}
+#mailstatus:not(:empty){margin-top:.8rem}
+#fromalbum{font:1rem Sans,sans-serif;color:var(--aqua);min-height:44px;text-align:center}
+#makepost{gap:.88rem;font:1.25rem var(--reading)}
+#makepost:hover{color:#abedff}
+#makepost .icon{width:22px;height:22px}
+@media(min-width:851px) and (max-width:1090px){
+ .dispatch{grid-template-columns:minmax(0,1fr) minmax(0,1.23fr);gap:0 5%}
+ .sendrow button{font-size:.935rem;padding:.7rem .8rem}
+}
+@media(max-width:850px){
+ .dispatch{width:min(89%,570px);grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"pitch" "choice" "art" "write"}
+ #postcards{padding:50px 0}
+ .pitch h2{font-size:clamp(2.15rem,9.85vw,3.8rem);line-height:1.08}
+ .pitch h2 em{display:inline}
+ .pitch .over{margin-bottom:.75rem}
+ .pitch .lede{font-size:1.01rem;margin-top:.84rem;line-height:1.48;max-width:none}
+ #stamps{gap:9px}
+ #stamps button{aspect-ratio:1.15;max-height:75px}
+ .selection{margin:1.45rem 0 1.1rem}
+ .strip-head{font-size:1.02rem}
+ .postart{margin:4.25% 2% 6%}
+ .sendrow,.options{justify-content:space-between;gap:.5rem}
+ .sendrow{margin-top:.56rem}
+ .sendrow button{flex:auto;padding:.7rem .48rem;font-size:.935rem}
+ .options button{font-size:.935rem}
+ #fromalbum{font-size:.88rem;gap:.3rem}
+}
+@media(max-width:385px){
+ .sendrow .icon,#fromalbum .icon{display:none}
+ .strip-head{font-size:.97rem}
+ .options .icon{width:16px}
+ .options button{font-size:.885rem}
+ #stamps{gap:7px}
+}
+@media print{#postcards{display:none!important}}
+
+
+#idea[hidden],#own[hidden]{display:none!important}
+#makepost{display:inline-flex;align-items:center;min-height:44px;gap:.85rem}
+#copydialog{padding:2rem;width:min(26rem,92vw)}
+#manualcopy{margin:1rem 0 0;padding:.5rem;font:1rem/1.5 Sans,sans-serif;width:100%}
+@media(max-width:680px){#makepost{font-size:1.2rem}#album{padding-inline:12px}#album .pager{gap:.55rem;font-size:.95rem}}
 </style>
 </head>
 <body data-portable>
@@ -377,9 +445,11 @@ dialog::backdrop{background:#031e31ec}
 <symbol id="link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 007 0l4-4a5 5 0 00-7-7l-2 2M14 11a5 5 0 00-7 0l-4 4a5 5 0 007 7l2-2"/></symbol>
 <symbol id="marker" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1116 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
 <symbol id="routeicon" viewBox="0 0 24 24"><circle cx="5" cy="18" r="3"/><circle cx="19" cy="5" r="3"/><path d="M8 18h9a3 3 0 100-6H7a3.5 3.5 0 110-7h9"/></symbol>
-<symbol id="audio" viewBox="0 0 24 24"><path d="M3 10v4m4-9v14m5-17v20m5-16v12m4-9v6" stroke-width="2"/></symbol>
-<symbol id="play" viewBox="0 0 24 24"><path d="M6 3v18l15-9Z" stroke="none" fill="currentColor"/></symbol>
-<symbol id="pause" viewBox="0 0 24 24"><path d="M8 4v16M16 4v16" stroke-width="4"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><path d="M5 6.5 7.5 3.8H16l2.5 2.7h2Q23 6.5 23 9v9q0 2-2.5 2h-17Q1 20 1 18V9q0-2.5 2.5-2.5Z"/><circle cx="12" cy="13" r="4"/><path d="M19.5 9.5h.2"/></symbol>
+<symbol id="shuffle" viewBox="0 0 24 24"><path d="M2 6h3c6 0 7 12 13 12h4m-3.5 3.5L22 18l-3.5-3.5M2 18h3q2.7 0 5-4M14 10q2-4 4-4h4M18.5 2.5 22 6l-3.5 3.5"/></symbol>
+<symbol id="pen" viewBox="0 0 24 24"><path d="m4 15-1 6 6-1L21 8q1.2-1.3 0-2.5l-2.5-2.4q-1.3-1-2.5 0ZM14 5l5 5M4 15l5 5"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M8 5.5 12 1.5l4 4m-4-4V15m-5-6H4.5v13h15V9H17"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 2v14m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
 <symbol id="printer" viewBox="0 0 24 24"><path d="M6 8V2h12v6M6 17H2V8h20v9h-4M6 14h12v8H6zM18 11h.4"/></symbol>
 <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></symbol>
 <symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
@@ -391,7 +461,7 @@ dialog::backdrop{background:#031e31ec}
  <a class="monogram" href="#top" aria-label="Anthony’s journal, home">AD</a>
  <button id="navTrigger" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><i></i><i></i><i></i></button>
  <nav id="nav" aria-label="Main">
-  <a href="#journey">The route</a><a href="#features">Experiences</a><a href="#gallery">Gallery</a><a href="#music">Soundtrack</a><a href="#family">For family</a>
+  <a href="#journey">The route</a><a href="#features">Experiences</a><a href="#gallery">Gallery</a><a href="#postcards">Photo postcards</a><a href="#family">For family</a>
   <button data-copy><svg class="icon"><use href="#link"/></svg>Copy trip link</button>
  </nav>
 </header>
@@ -420,9 +490,9 @@ dialog::backdrop{background:#031e31ec}
    <a class="explore" href="#journey">Explore the route <svg aria-hidden="true" viewBox="0 0 20 26"><path d="M10 1V24M2 16l8 8 8-8"/></svg></a>
   </div>
  </section>
- <div class="interlude">
+ <div class="countbar">
   <div class="frame">
-   <button id="quickplay" aria-label="Play the soundtrack" aria-pressed="false"><span class="round"><svg class="icon"><use href="#play"/></svg></span><span class="songname">Play the soundtrack</span></button>
+   <a id="makepost" href="#postcards"><svg aria-hidden="true" class="icon"><use href="#camera"/></svg>Pick my next photo <span aria-hidden="true">↓</span></a>
    <div class="countdown"><span id="phase">Until trip week</span><div id="count" role="timer" aria-label="Countdown to the start of my travel week"><span><b>–</b> days</span><span><b>–</b> hrs</span><span><b>–</b> min</span><span><b>–</b> sec</span></div></div>
   </div>
  </div>
@@ -494,13 +564,37 @@ dialog::backdrop{background:#031e31ec}
   <p class="lede">The cover and photos here are AI-generated previews. I’ll bring back my own pictures for y’all.</p>
   <div id="tiles"></div>
  </section>
- <section id="music" class="frame chapter">
-  <div class="twocol">
-   <div><p class="over">The soundtrack</p><h2>After Sunset <em>Radio</em></h2>
-    <p class="lede">Four original instrumentals for the journey. Amapiano for Jozi, island soul for Mauritius and a beat to watch the Chobe River go by.</p>
-    <p role="status" id="audioStatus"></p>
+ <section id="postcards" aria-labelledby="asktitle" tabindex="-1">
+  <div class="frame dispatch">
+   <div class="pitch">
+    <p class="over">A postcard for Anthony</p>
+    <h2 id="asktitle">Y’all call <em>the shots.</em></h2>
+    <p class="lede">I’m coming home with way too many pictures. Y’all might as well pick a few. Choose a stop, then send me the shot you want.</p>
    </div>
-   <div id="tracks"></div>
+   <div class="selection">
+    <div class="strip-head"><span id="placeName"></span><span id="shotNumber"></span></div>
+    <div id="stamps" role="group" aria-label="Postcard destinations"></div>
+   </div>
+   <div class="postart">
+    <canvas role="img" aria-label="Postcard preview" id="card" width="1600" height="1240"></canvas>
+    <p id="readcard" class="sr-only" aria-live="polite"></p>
+   </div>
+   <div class="compose">
+    <div class="options">
+     <button id="idea"><svg aria-hidden="true" class="icon"><use href="#shuffle"/></svg>Another idea</button>
+     <button id="write" aria-expanded="false" aria-controls="own"><svg aria-hidden="true" class="icon"><use href="#pen"/></svg><span>Write my own</span></button>
+    </div>
+    <div id="own" hidden>
+     <label for="request">What should I photograph?</label>
+     <textarea maxlength="96" id="request" rows="2" placeholder="Tell me what you want to see…" autocomplete="off"></textarea>
+     <div><span>Only on this device until you share.</span><span id="chars">0 / 96</span></div>
+    </div>
+    <div class="sendrow">
+     <button id="sendcard" disabled><svg class="icon" aria-hidden="true"><use href="#share"/></svg><span>Share postcard</span></button>
+     <button id="savecard" disabled><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Save image</button>
+    </div>
+    <p id="mailstatus" role="status"></p>
+   </div>
   </div>
  </section>
  <section class="frame chapter" id="family">
@@ -510,11 +604,12 @@ dialog::backdrop{background:#031e31ec}
  </section>
 </main>
 <footer class="frame"><span id="privacy">Some details are kept private for safety.</span><a href="#top">Back to top</a></footer>
-<dialog id="album" aria-label="Gallery viewer"><div class="toolbar"><span id="num"></span><button aria-label="Close gallery" data-dismiss><svg class="icon"><use href="#close"/></svg></button></div><img alt="" id="big"><p id="description" aria-live="polite"></p><div class="pager"><button id="prev">Previous</button><button id="next">Next</button></div></dialog>
+<dialog id="album" aria-label="Gallery viewer"><div class="toolbar"><span id="num"></span><button aria-label="Close gallery" data-dismiss><svg class="icon"><use href="#close"/></svg></button></div><img alt="" id="big"><p id="description" aria-live="polite"></p><div class="pager"><button id="prev">Previous</button><button id="fromalbum"><svg class="icon" aria-hidden="true"><use href="#camera"/></svg>Make a postcard</button><button id="next">Next</button></div></dialog>
 <dialog id="sharebox" aria-label="Share this journal"><h3>Share the journey</h3><p id="sharehelp"></p><input type="text" aria-label="Page link" readonly><button class="action" data-dismiss>Close</button></dialog>
+<dialog id="copydialog" aria-label="Copy your photo request"><label for="manualcopy">Copy this into a message to Anthony.</label><textarea id="manualcopy" rows="5" readonly></textarea><button class="action" data-dismiss>Close</button></dialog>
 <div id="toast" role="status"></div>
-<noscript><p>My trip starts in Johannesburg, South Africa, then takes me to Mauritius, Cape Town, Victoria Falls in Zimbabwe, Livingstone in Zambia and Chobe in Botswana. Turn on JavaScript for the map, stories and music.</p></noscript>
-<script id="fallback" type="application/json">{"title": "Southern Africa After Sunset", "season": "December 2026 – January 2027", "countries": ["South Africa", "Mauritius", "Zimbabwe", "Zambia", "Botswana"], "route": [{"city": "Johannesburg", "country": "South Africa", "area": "Rosebank", "title": "Midnight in Jozi", "flow": "Start and finish in Johannesburg", "vibe": "Rosebank is familiar territory. This time I’m planning a little art, some music history and a seat above the city when the clock hits twelve.", "moment": "An afternoon of galleries around Keyes Art Mile, then dinner in Rosebank.", "shot": "Catch the skyline just as the windows light up.", "evening": "I’m hoping for a rooftop table where I can sit and talk over dinner, then stay for midnight.", "wow": "Counting down to a new year in Johannesburg.", "art": "jozi", "pin": [303, 318], "label": [361, 354], "map": "Jozi", "paragraphs": ["Give me a good dinner, a little amapiano and a rooftop table where I can still hear the person next to me. If I catch some fireworks over Johannesburg at midnight, that’s my kind of New Year’s Eve.", "Growing up in Queens, I know how much a neighborhood can shape the sound of a city. In Sophiatown I want to hear about Miriam Makeba, Hugh Masekela and the music people made there before apartheid forced families from their homes."], "summary": "Sophiatown’s music history and New Year’s Eve on a rooftop", "key": "johannesburg"}, {"city": "Mauritius", "country": "Mauritius", "area": "Northwest coast", "title": "Beneath Le Morne", "flow": "Johannesburg to Mauritius", "vibe": "I’m starting with a swim in the lagoon. Then I want to see the colored earth at Chamarel and spend time at the foot of Le Morne.", "moment": "Try dholl puri and leave room for a visit to the Intercontinental Slavery Museum in Port Louis.", "shot": "Le Morne Brabant rising above the lagoon.", "evening": "Watch the boats come in on the northwest coast as the lagoon turns gold.", "wow": "Looking up at Le Morne Brabant after visiting the memorial to those who escaped slavery.", "art": "lagoon", "pin": [684, 228], "label": [665, 296], "map": "Mauritius", "paragraphs": ["After visiting Gorée Island and Kunta Kinteh Island, I want to hear another part of our history, this time in the Indian Ocean. At Le Morne I’ll stand at the foot of the mountain where people who escaped slavery found refuge.", "I’ve also got my eye on the seven colors of the earth at Chamarel, a hot dholl puri in Port Louis and a morning snorkeling the lagoon on the northwest coast. For once, I might even leave the camera in the bag. Might."], "summary": "Snorkeling, a visit to Le Morne and a taste of Port Louis", "key": "mauritius"}, {"city": "Cape Town", "country": "South Africa", "area": "V&A Waterfront", "title": "Back in the cage", "flow": "Mauritius to Cape Town", "vibe": "Back in Cape Town for a short stay. I’m hoping for clear skies over Lion’s Head and a calm day on the water for a second turn in the shark cage.", "moment": "A Cape Malay lunch in Bo-Kaap. If time allows, I’d also love to walk through Langa with a local guide and hear the neighborhood’s stories.", "shot": "The first light over the city on a guided hike up Lion’s Head.", "evening": "Take my shoes off at Camps Bay and stay for sunset.", "wow": "Another shark cage dive off Gansbaai, if the sea cooperates. I’m setting aside a full day for it.", "art": "cape", "pin": [110, 425], "label": [76, 354], "map": "Cape Town", "paragraphs": ["Y’all remember that shark cage diving video from my last trip to South Africa? Well, I’m going back. If the sea cooperates, I’m setting aside a whole day for another trip out of Gansbaai.", "The next morning I want to watch the city wake up on a guided hike up Lion’s Head. Then I’ve got my eye on a Cape Malay lunch in Bo-Kaap, a coconut-covered koesister and one last sunset with my feet in the sand at Camps Bay."], "summary": "Shark cage diving, sunrise on Lion’s Head and sunset at Camps Bay", "key": "cape-town"}, {"city": "Victoria Falls", "country": "Zimbabwe", "area": "Victoria Falls town", "title": "Before I see the water", "flow": "Cape Town to Victoria Falls, Zimbabwe", "vibe": "I want to hear the Falls before I see them. On the Zimbabwe side, I’ll follow the rainforest path and stop wherever the spray opens up a view.", "moment": "Look for stone carvings in town and meet a local sculptor if I get the chance.", "shot": "A rainbow in the spray, if the sun and mist line up.", "evening": "A Zambezi sunset cruise is on my wish list.", "wow": "Standing close enough for the sound to drown out the whole conversation.", "art": "falls", "pin": [316, 184], "label": [449, 188], "map": "Victoria Falls", "paragraphs": ["I keep thinking about the walk through the rainforest on the Zimbabwe side. How far away will I be when I first hear Victoria Falls? I’m bringing the camera, but I want to stand there for a minute and just listen.", "Then I want to get on the Zambezi upstream at sunset. It’s hard to picture that stretch of quiet water turning into the roar I’ll hear at the edge of the gorge."], "summary": "A rainforest walk in the spray and a sunset cruise on the Zambezi", "key": "victoria-falls"}, {"city": "Livingstone", "country": "Zambia", "area": "Day trip from Zimbabwe", "title": "Just me and the pilot", "flow": "Day trip to Livingstone, Zambia, then back to Zimbabwe", "vibe": "Same waterfall, a whole new angle. I want to see the gorge from Zambia and, weather permitting, take a microlight flight over the Zambezi.", "moment": "Make time for a Zambian lunch in Livingstone after the viewpoints.", "shot": "The bridge framed by the two sides of the gorge.", "evening": "Back on the Zimbabwe side for dinner.", "wow": "Following the river from above in an open-air microlight.", "art": "flight", "pin": [342, 151], "label": [417, 88], "map": "Livingstone", "paragraphs": ["On the Zambia side I want to see the bridge from the gorge, then get a whole different perspective. If the weather holds, I’m going up in an open-air microlight out of Livingstone.", "From the ground I can only see part of the Falls at once. From up there, I want to pick out the little islands in the Zambezi and follow the water right up to the drop."], "summary": "The Zambian viewpoints and a microlight flight over the Falls", "key": "livingstone"}, {"city": "Chobe & Kasane", "country": "Botswana", "area": "Day safari from Victoria Falls", "title": "The shot I’m waiting for", "flow": "Day safari from Victoria Falls, then back to Zimbabwe before the return to Johannesburg", "vibe": "One day in Botswana, two ways to look for wildlife. I’m hoping to spot elephants on the bank, hippos in the water and a fish eagle overhead.", "moment": "Break for lunch around Kasane between the river and the drive.", "shot": "An elephant’s reflection broken up by the ripples.", "evening": "Back in Victoria Falls, pick out a favorite photo before heading home through Jozi.", "wow": "Seeing the same stretch of Chobe from the river and from the bush.", "art": "chobe", "pin": [269, 166], "label": [164, 120], "map": "Chobe", "paragraphs": ["I can already tell y’all which picture I want to bring back from Botswana. An elephant walking down to the Chobe River with a little one trying to keep up. If they get close enough to see their reflections, even better.", "I’ll spend part of the day looking for wildlife from a boat, then trade the water for a game drive. I’m curious how much I’ll spot once somebody shows me what to look for in the grass."], "summary": "A Chobe River boat safari and a game drive from Kasane", "key": "chobe"}], "gallery": [{"art": "jozi", "caption": "Jozi at blue hour", "name": "Johannesburg", "alt": "Johannesburg skyline and warm windows at dusk", "photo": "", "placeholder": "Replace with your photo.", "country": "South Africa"}, {"art": "lagoon", "caption": "The last light on the lagoon", "name": "Le Morne", "alt": "A white sailboat against Le Morne mountain and a turquoise lagoon", "photo": "", "placeholder": "Replace with your photo.", "country": "Mauritius"}, {"art": "cape", "caption": "Last light at Camps Bay", "name": "Cape Town", "alt": "Warm light on Lion’s Head above Camps Bay beach and the Atlantic in Cape Town", "photo": "", "placeholder": "Replace with your photo.", "country": "South Africa"}, {"art": "falls", "caption": "Mist above the gorge", "name": "Victoria Falls", "alt": "Sunlight on the long curtain of Victoria Falls and mist drifting over the gorge", "photo": "", "placeholder": "Replace with your photo.", "country": "Zimbabwe"}, {"art": "flight", "caption": "Following the Zambezi from above", "name": "Livingstone", "alt": "An open-air microlight flying above the spray of Victoria Falls from Zambia", "photo": "", "placeholder": "Replace with your photo.", "country": "Zambia"}, {"art": "chobe", "caption": "A family at the water’s edge", "name": "Chobe River", "alt": "A group of elephants and a calf wading in the shallows of the Chobe River", "photo": "", "placeholder": "Replace with your photo.", "country": "Botswana"}], "playlist": [{"title": "Rosebank after dark", "mood": "Amapiano · A gentle pulse for Jozi", "bpm": 109, "key": 53, "pattern": 0}, {"title": "West coast gold", "mood": "Island soul · Last light on the water", "bpm": 94, "key": 57, "pattern": 3}, {"title": "Through the mist", "mood": "Soul · Electric keys over the Zambezi", "bpm": 80, "key": 55, "pattern": 1}, {"title": "Waterline", "mood": "Instrumental hip-hop · Drums for the Chobe River", "bpm": 88, "key": 50, "pattern": 2}], "message": "Y’all know once I get home I’m going to make everybody look at my pictures. This time, pick one you want me to bring back. I’ll see what I can do.", "privacy": "Some details are kept private for safety.", "throughMonth": "2027-01", "tripWeekStarts": "2026-12-28"}</script>
+<noscript><p>My trip starts in Johannesburg, South Africa, then takes me to Mauritius, Cape Town, Victoria Falls in Zimbabwe, Livingstone in Zambia and Chobe in Botswana. Turn on JavaScript for the map, stories and photo postcards.</p></noscript>
+<script id="fallback" type="application/json">{"title": "Southern Africa After Sunset", "season": "December 2026 – January 2027", "countries": ["South Africa", "Mauritius", "Zimbabwe", "Zambia", "Botswana"], "route": [{"city": "Johannesburg", "country": "South Africa", "area": "Rosebank", "title": "Midnight in Jozi", "flow": "Start and finish in Johannesburg", "vibe": "Rosebank is familiar territory. This time I’m planning a little art, some music history and a seat above the city when the clock hits twelve.", "moment": "An afternoon of galleries around Keyes Art Mile, then dinner in Rosebank.", "shot": "Catch the skyline just as the windows light up.", "evening": "I’m hoping for a rooftop table where I can sit and talk over dinner, then stay for midnight.", "wow": "Counting down to a new year in Johannesburg.", "art": "jozi", "pin": [303, 318], "label": [361, 354], "map": "Jozi", "paragraphs": ["Give me a good dinner, a little amapiano and a rooftop table where I can still hear the person next to me. If I catch some fireworks over Johannesburg at midnight, that’s my kind of New Year’s Eve.", "Growing up in Queens, I know how much a neighborhood can shape the sound of a city. In Sophiatown I want to hear about Miriam Makeba, Hugh Masekela and the music people made there before apartheid forced families from their homes."], "summary": "Sophiatown’s music history and New Year’s Eve on a rooftop", "key": "johannesburg"}, {"city": "Mauritius", "country": "Mauritius", "area": "Northwest coast", "title": "Beneath Le Morne", "flow": "Johannesburg to Mauritius", "vibe": "I’m starting with a swim in the lagoon. Then I want to see the colored earth at Chamarel and spend time at the foot of Le Morne.", "moment": "Try dholl puri and leave room for a visit to the Intercontinental Slavery Museum in Port Louis.", "shot": "Le Morne Brabant rising above the lagoon.", "evening": "Watch the boats come in on the northwest coast as the lagoon turns gold.", "wow": "Looking up at Le Morne Brabant after visiting the memorial to those who escaped slavery.", "art": "lagoon", "pin": [684, 228], "label": [665, 296], "map": "Mauritius", "paragraphs": ["After visiting Gorée Island and Kunta Kinteh Island, I want to hear another part of our history, this time in the Indian Ocean. At Le Morne I’ll stand at the foot of the mountain where people who escaped slavery found refuge.", "I’ve also got my eye on the seven colors of the earth at Chamarel, a hot dholl puri in Port Louis and a morning snorkeling the lagoon on the northwest coast. For once, I might even leave the camera in the bag. Might."], "summary": "Snorkeling, a visit to Le Morne and a taste of Port Louis", "key": "mauritius"}, {"city": "Cape Town", "country": "South Africa", "area": "V&A Waterfront", "title": "Back in the cage", "flow": "Mauritius to Cape Town", "vibe": "Back in Cape Town for a short stay. I’m hoping for clear skies over Lion’s Head and a calm day on the water for a second turn in the shark cage.", "moment": "A Cape Malay lunch in Bo-Kaap. If time allows, I’d also love to walk through Langa with a local guide and hear the neighborhood’s stories.", "shot": "The first light over the city on a guided hike up Lion’s Head.", "evening": "Take my shoes off at Camps Bay and stay for sunset.", "wow": "Another shark cage dive off Gansbaai, if the sea cooperates. I’m setting aside a full day for it.", "art": "cape", "pin": [110, 425], "label": [76, 354], "map": "Cape Town", "paragraphs": ["Y’all remember that shark cage diving video from my last trip to South Africa? Well, I’m going back. If the sea cooperates, I’m setting aside a whole day for another trip out of Gansbaai.", "The next morning I want to watch the city wake up on a guided hike up Lion’s Head. Then I’ve got my eye on a Cape Malay lunch in Bo-Kaap, a coconut-covered koesister and one last sunset with my feet in the sand at Camps Bay."], "summary": "Shark cage diving, sunrise on Lion’s Head and sunset at Camps Bay", "key": "cape-town"}, {"city": "Victoria Falls", "country": "Zimbabwe", "area": "Victoria Falls town", "title": "Before I see the water", "flow": "Cape Town to Victoria Falls, Zimbabwe", "vibe": "I want to hear the Falls before I see them. On the Zimbabwe side, I’ll follow the rainforest path and stop wherever the spray opens up a view.", "moment": "Look for stone carvings in town and meet a local sculptor if I get the chance.", "shot": "A rainbow in the spray, if the sun and mist line up.", "evening": "A Zambezi sunset cruise is on my wish list.", "wow": "Standing close enough for the sound to drown out the whole conversation.", "art": "falls", "pin": [316, 184], "label": [449, 188], "map": "Victoria Falls", "paragraphs": ["I keep thinking about the walk through the rainforest on the Zimbabwe side. How far away will I be when I first hear Victoria Falls? I’m bringing the camera, but I want to stand there for a minute and just listen.", "Then I want to get on the Zambezi upstream at sunset. It’s hard to picture that stretch of quiet water turning into the roar I’ll hear at the edge of the gorge."], "summary": "A rainforest walk in the spray and a sunset cruise on the Zambezi", "key": "victoria-falls"}, {"city": "Livingstone", "country": "Zambia", "area": "Day trip from Zimbabwe", "title": "Just me and the pilot", "flow": "Day trip to Livingstone, Zambia, then back to Zimbabwe", "vibe": "Same waterfall, a whole new angle. I want to see the gorge from Zambia and, weather permitting, take a microlight flight over the Zambezi.", "moment": "Make time for a Zambian lunch in Livingstone after the viewpoints.", "shot": "The bridge framed by the two sides of the gorge.", "evening": "Back on the Zimbabwe side for dinner.", "wow": "Following the river from above in an open-air microlight.", "art": "flight", "pin": [342, 151], "label": [417, 88], "map": "Livingstone", "paragraphs": ["On the Zambia side I want to see the bridge from the gorge, then get a whole different perspective. If the weather holds, I’m going up in an open-air microlight out of Livingstone.", "From the ground I can only see part of the Falls at once. From up there, I want to pick out the little islands in the Zambezi and follow the water right up to the drop."], "summary": "The Zambian viewpoints and a microlight flight over the Falls", "key": "livingstone"}, {"city": "Chobe & Kasane", "country": "Botswana", "area": "Day safari from Victoria Falls", "title": "The shot I’m waiting for", "flow": "Day safari from Victoria Falls, then back to Zimbabwe before the return to Johannesburg", "vibe": "One day in Botswana, two ways to look for wildlife. I’m hoping to spot elephants on the bank, hippos in the water and a fish eagle overhead.", "moment": "Break for lunch around Kasane between the river and the drive.", "shot": "An elephant’s reflection broken up by the ripples.", "evening": "Back in Victoria Falls, pick out a favorite photo before heading home through Jozi.", "wow": "Seeing the same stretch of Chobe from the river and from the bush.", "art": "chobe", "pin": [269, 166], "label": [164, 120], "map": "Chobe", "paragraphs": ["I can already tell y’all which picture I want to bring back from Botswana. An elephant walking down to the Chobe River with a little one trying to keep up. If they get close enough to see their reflections, even better.", "I’ll spend part of the day looking for wildlife from a boat, then trade the water for a game drive. I’m curious how much I’ll spot once somebody shows me what to look for in the grass."], "summary": "A Chobe River boat safari and a game drive from Kasane", "key": "chobe"}], "gallery": [{"art": "jozi", "caption": "Jozi at blue hour", "name": "Johannesburg", "alt": "Johannesburg skyline and warm windows at dusk", "photo": "", "placeholder": "Replace with your photo.", "country": "South Africa", "ideas": ["get the city lights in your glasses so I can see Jozi twice.", "show me if the Jozi skyline can outshine your New Year’s outfit.", "find a piece of street art in Jozi that reminds you of Queens."]}, {"art": "lagoon", "caption": "The last light on the lagoon", "name": "Le Morne", "alt": "A white sailboat against Le Morne mountain and a turquoise lagoon", "photo": "", "placeholder": "Replace with your photo.", "country": "Mauritius", "ideas": ["show me that dholl puri before you call it a light snack.", "get your feet and the lagoon in one shot so I can be jealous.", "show me Le Morne from the water’s edge, just before sunset."]}, {"art": "cape", "caption": "Last light at Camps Bay", "name": "Cape Town", "alt": "Warm light on Lion’s Head above Camps Bay beach and the Atlantic in Cape Town", "photo": "", "placeholder": "Replace with your photo.", "country": "South Africa", "ideas": ["show me your brave face on dry land before shark dive number two.", "make it look like Lion’s Head is wearing your bucket hat.", "catch the last bit of sunlight on the waves at Camps Bay."]}, {"art": "falls", "caption": "Mist above the gorge", "name": "Victoria Falls", "alt": "Sunlight on the long curtain of Victoria Falls and mist drifting over the gorge", "photo": "", "placeholder": "Replace with your photo.", "country": "Zimbabwe", "ideas": ["show me what the mist did to that perfectly good bucket hat.", "if a rainbow shows up, catch the end of it in your hat.", "get a picture of the river before all that water goes over the edge."]}, {"art": "flight", "caption": "Following the Zambezi from above", "name": "Livingstone", "alt": "An open-air microlight flying above the spray of Victoria Falls from Zambia", "photo": "", "placeholder": "Replace with your photo.", "country": "Zambia", "ideas": ["give me your best pilot pose with both feet on the ground.", "show me how small the bridge looks next to the gorge.", "get a photo beside the microlight so I can see what you signed up for."]}, {"art": "chobe", "caption": "A family at the water’s edge", "name": "Chobe River", "alt": "A group of elephants and a calf wading in the shallows of the Chobe River", "photo": "", "placeholder": "Replace with your photo.", "country": "Botswana", "ideas": ["if the elephants come down to the river, look for the littlest one.", "give me your best safari photographer pose with the lens cap on.", "catch a reflection in the Chobe River before the ripples get to it."]}], "message": "Some of y’all ask me to send pictures before I’ve even packed. Now you get to tell me which ones. And when I get home, I’m still making everybody sit through the whole camera roll.", "privacy": "Some details are kept private for safety.", "throughMonth": "2027-01", "tripWeekStarts": "2026-12-28"}</script>
 <script>'use strict';
 (() => {
 const $ = s => document.querySelector(s);
@@ -636,65 +731,192 @@ d.route.forEach((s,i)=>{
  a.querySelector('[data-return]').onclick=(e)=>{ e.preventDefault();selectStop(i,true,true);$('#atlas').scrollIntoView({block:'center'});$$('.point')[i].focus({preventScroll:true});};
  $('#stories').append(a);
 });
-let context,bus,poll,idx=0,playing=false,noise,beat,nextAt;
-
-$('#tracks').innerHTML=d.playlist.map((s,i)=>'<button class="track" aria-pressed="false"><span class="round">'+icon('play')+'</span><span>'+esc(s.title)+'<small>'+esc(s.mood)+'</small></span>'+icon('audio')+'</button>').join('');
-function status(){
- const quick=$('#quickplay'),label=playing?'Pause soundtrack':'Play the soundtrack';
- quick.setAttribute('aria-pressed',String(playing));quick.setAttribute('aria-label',label);
- quick.querySelector('.round').innerHTML=icon(playing?'pause':'play');
- quick.querySelector('.songname').textContent=label;
- $$('.track').forEach((b,i)=>{b.setAttribute('aria-pressed',String(playing&&idx===i));b.querySelector('.round').innerHTML=icon(playing&&idx===i?'pause':'play')});
- $('#audioStatus').textContent=playing?'Now playing · '+d.playlist[idx].title:'';
-
+// Photo postcards are built in the visitor's browser. No form, account or upload.
+const panelCard=$('#postcards'),canvas=$('#card'),ink=canvas.getContext('2d');
+const own=$('#own'),draft=$('#request'),save=$('#savecard'),send=$('#sendcard'),feedback=$('#mailstatus');
+const notes=photos.map(()=>({idea:0,custom:false,value:''}));
+const stampButtons=[],cardImages=[];
+let stopIndex=3, mailCycle=0, cardFile=null, ready=false;
+const fontsLoaded=document.fonts?Promise.all([document.fonts.load('104px Bodoni'),document.fonts.load('italic 68px Bodoni'),document.fonts.load('700 28px Sans')]).catch(()=>{}):Promise.resolve();
+const canShare=!!(navigator.share && navigator.canShare && window.File && window.isSecureContext);
+function nameAt(i){return photos[i].name+' · '+photos[i].country}
+function bodyText(i){
+ const note=notes[i];
+ return (note.custom?note.value.trim().replace(/\s+/g,' '):photos[i].ideas[note.idea]);
 }
-function tone(at,midi,seconds,level,kind='sine',bend=0){
- const osc=context.createOscillator(),vol=context.createGain();
- osc.type=kind;const f=440*Math.pow(2,(midi-69)/12);
- osc.frequency.setValueAtTime(f,at);
- if(bend)osc.frequency.exponentialRampToValueAtTime(bend,at+.12);
- vol.gain.setValueAtTime(.00001,at);vol.gain.exponentialRampToValueAtTime(level,at+(bend ? .005:.025));vol.gain.exponentialRampToValueAtTime(.0001,at+seconds);
- osc.connect(vol).connect(bus);osc.start(at);osc.stop(at+seconds+.02)
+function wish(i){
+ const t=bodyText(i);
+ return !t?'Anthony, …':/^anthony\b/i.test(t)?t:'Anthony, '+t;
 }
-function hiss(at,level,ms,freq){
- const src=context.createBufferSource(),gain=context.createGain(),filter=context.createBiquadFilter();src.buffer=noise;
- filter.type='highpass';filter.frequency.value=freq;gain.gain.setValueAtTime(level,at);gain.gain.exponentialRampToValueAtTime(.0001,at+ms);
- src.connect(filter).connect(gain).connect(bus);src.start(at);src.stop(at+ms+.02)
+function requestText(){return nameAt(stopIndex)+'\n'+wish(stopIndex)}
+function enableCard(){
+ const valid=bodyText(stopIndex).length>0;
+ save.disabled=!valid||!ready;
+ send.disabled=!valid||!ready;
 }
-function schedule(){
- const t=d.playlist[idx],pattern=t.pattern,unit=15/t.bpm;
- if(nextAt<context.currentTime-.4)nextAt=context.currentTime+.04;
- while(nextAt<context.currentTime+.16){
-  const n=beat%16,bar=Math.floor(beat/16)%4,root=t.key+[[0,5,-2,3],[0,-5,-7,-2],[0,3,5,-2],[0,5,3,7]][pattern][bar];
-  const a=nextAt+(n%2?unit*(pattern===2 ? .24:.1):0);
-  const chords=bar%2===0?[0,3,7,10,14]:[0,4,7,11,14];
-  if(n===0||n===[7,10,11,6][pattern])chords.forEach((x,i)=>tone(a+i*.014,root+x,unit*(pattern===1?15:9),.062));
-  if([0,6,10].includes(n))tone(a,root-12+(n===6?7:0),unit*6,.168,'sine',pattern===0&&n===10?49:0);
-  if([[0,4,8,12],[0,11],[0,7,10],[0,6,8,14]][pattern].includes(n))tone(a,48,.33,.24,'sine',48);
-  if(n===4||n===12)hiss(a,pattern===1 ? .021:.056,.16,1350);
-  if(n%2===0||n===15)hiss(a,n%4===2 ? .028:.013,.067,7000);
-  const part=[[0,3,6,11,14],[2,7,10,15],[1,5,7,9,12],[2,6,9,11,15]][pattern].indexOf(n);
-  if(part!==-1){const m=root+12+chords[([2,4,3,1,0][part]+bar)%5];tone(a,m,1.03,.05);tone(a+.24,m,.5,.013)}
-  beat++;nextAt+=unit;
+function chooseSharing(){
+ let shareFiles=false;
+ try{shareFiles=!!(canShare && cardFile && navigator.canShare({files:[cardFile]}))}catch{}
+ send.dataset.mode=shareFiles?'image':(navigator.share&&window.isSecureContext?'text':'copy');
+ send.querySelector('span').textContent=shareFiles?'Share postcard':send.dataset.mode==='text'?'Share request':'Copy request';
+ send.querySelector('use').setAttribute('href',send.dataset.mode==='copy'?'#link':'#share');
+}
+// Flexible word lengths, including names and unbroken strings.
+function fitLine(text,max){
+ const result=[];let line='';
+ for(const word of text.split(' ')){
+  const combined=(line?line+' ':'')+word;
+  if(ink.measureText(combined).width<=max){line=combined;continue}
+  if(line){result.push(line);line=''}
+  for(const glyph of Array.from(word)){
+   if(line&&ink.measureText(line+glyph).width>max){result.push(line);line=''}
+   line+=glyph;
+  }
+ }
+ if(line)result.push(line);
+ return result;
+}
+function label(t,x,y,size,spaces,align='left'){
+ ink.save();ink.textAlign=align;ink.font='700 '+size+'px Sans, sans-serif';
+ if('letterSpacing' in ink)ink.letterSpacing=spaces+'px';
+ ink.fillText(t,x,y);ink.restore();
+}
+function postmark(i){
+ ink.save();ink.translate(1374,210);ink.rotate(.13);
+ ink.strokeStyle='#0d5363';ink.lineWidth=4;ink.fillStyle='#fff9e8';
+ ink.beginPath();ink.rect(-104,-121,208,242);ink.fill();
+ for(let x=-100;x<=100;x+=20)for(const y of [-121,121]){
+  ink.beginPath();ink.arc(x,y,6.9,0,Math.PI*2);ink.fill();
+ }
+ for(let y=-120;y<=120;y+=20)for(const x of [-104,104]){
+  ink.beginPath();ink.arc(x,y,6.9,0,Math.PI*2);ink.fill();
+ }
+ ink.fillStyle='#badfe0';ink.fillRect(-90,-108,180,216);
+ ink.fillStyle='#d06b43';ink.beginPath();ink.arc(0,-15,47,0,Math.PI*2);ink.fill();
+ ink.fillStyle='#badfe0';ink.fillRect(-89,-5,178,100);
+ for(let r=0;r<4;r++){
+  const top=-3+r*15;ink.beginPath();ink.moveTo(-75,top);
+  ink.bezierCurveTo(-35,top-23,35,top+23,75,top);ink.stroke();
+ }
+ ink.fillStyle='#034454';label('AD',0,-73,25,4,'center');label('№ '+num(i),0,89,27,2,'center');
+ ink.rotate(-.25);ink.lineWidth=4;ink.strokeStyle='rgba(255,255,248,.86)';
+ for(let r=0;r<4;r++){const y=24+r*17;ink.beginPath();ink.moveTo(-317,y);ink.bezierCurveTo(-224,y-30,-211,y+30,-116,y);ink.stroke()}
+ ink.restore();
+}
+function sketch(i,img){
+ const p=photos[i],W=1600,H=1240,m=48,w=W-m*2,h=800;
+ ink.save();ink.fillStyle='#fffdf6';ink.fillRect(0,0,W,H);
+ if(img && img.naturalWidth){
+  const scale=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+  const sw=w/scale,sh=h/scale;
+  const focal=({flight:.46,cape:.4,falls:.55,chobe:.5,jozi:.48,lagoon:.52})[p.art]||.5;
+  ink.drawImage(img,(img.naturalWidth-sw)/2,(img.naturalHeight-sh)*focal,sw,sh,m,m,w,h);
+ }else{ink.fillStyle='#306c80';ink.fillRect(m,m,w,h)}
+ const wash=ink.createLinearGradient(0,442,0,848);
+ wash.addColorStop(0,'rgba(1,19,35,0)');wash.addColorStop(1,'rgba(1,26,43,.86)');
+ ink.fillStyle=wash;ink.fillRect(m,442,w,406);
+ postmark(i);
+ ink.fillStyle='white';ink.textAlign='left';ink.font='112px Bodoni, Georgia, serif';
+ ink.fillText(p.name,102,706,1380);
+ label(p.country.toUpperCase(),110,787,42,7);
+ ink.fillStyle='#072e44';ink.textAlign='center';
+ let size=70,lines;
+ do{
+  ink.font='italic '+size+'px Bodoni, Georgia, serif';
+  lines=fitLine(wish(i),1430);
+  if(lines.length<=2 || (lines.length<=3 && size<=57) || size<=35)break;
+  size-=1;
+ }while(size>33);
+ const stride=size*1.21;
+ ink.lineWidth=1.1;ink.strokeStyle=ink.fillStyle;ink.lineJoin='round';
+ lines.forEach((s,k)=>{
+  const y=1000+size*.31+(k-(lines.length-1)/2)*stride;
+  ink.strokeText(s,800,y,1440);ink.fillText(s,800,y,1440);
+ });
+ ink.strokeStyle='#83a5a6';ink.lineWidth=2;ink.beginPath();ink.moveTo(76,1144);ink.lineTo(1524,1144);ink.stroke();
+ ink.fillStyle='#245569';
+ label('SOUTHERN AFRICA AFTER SUNSET',78,1201,27,3.6);
+ label(p.photo?'PHOTO REQUEST': 'AI PREVIEW',1520,1201,26,3.2,'right');
+ ink.restore();
+}
+async function paint(){
+ const cycle=++mailCycle,i=stopIndex,img=cardImages[i];
+ ready=false;cardFile=null;enableCard();feedback.textContent='';
+ const description=nameAt(i)+'. '+wish(i);
+ $('#readcard').textContent=description;canvas.setAttribute('aria-label',description);
+ await fontsLoaded;
+ if(!img.complete)await img.decode().catch(()=>{});
+ if(cycle!==mailCycle)return;
+ sketch(i,img);
+ if(!img.naturalWidth)feedback.textContent='The photo couldn’t load. The request is still available.';
+ const done=blob=>{
+  if(cycle!==mailCycle)return;
+  if(blob)cardFile=new File([blob],'After-Sunset-'+photos[i].art+'.jpg',{type:'image/jpeg'});
+  ready=true;chooseSharing();enableCard();
+  if(!blob){save.disabled=true;feedback.textContent='You can still share the written request.'}
+ };
+ try{canvas.toBlob(done,'image/jpeg',.94)}catch{done(null)}
+}
+function chooseShot(i){
+ stopIndex=wrap(i);
+ const n=notes[stopIndex];
+ stampButtons.forEach((el,k)=>el.setAttribute('aria-pressed',String(k===stopIndex)));
+ $('#placeName').textContent=nameAt(stopIndex);$('#shotNumber').textContent=num(stopIndex)+' / '+num(photos.length-1);
+ $('#write').setAttribute('aria-expanded',String(n.custom));$('#write span').textContent=n.custom?'Use a suggestion':'Write my own';
+ own.hidden=!n.custom;draft.value=n.value;$('#chars').textContent=n.value.length+' / 96';
+ $('#idea').hidden=n.custom;
+ paint();
+}
+photos.forEach((p,i)=>{
+ const b=document.createElement('button'),img=document.createElement('img');
+ img.alt='';img.src=src(p);img.className=p.art;
+ b.setAttribute('aria-label',nameAt(i));b.title=nameAt(i);b.onclick=()=>chooseShot(i);
+ b.append(img);$('#stamps').append(b);stampButtons.push(b);cardImages.push(img);
+});
+allowSwipe(canvas,step=>chooseShot(stopIndex+step));
+$('#idea').onclick=()=>{
+ const n=notes[stopIndex];n.idea=(n.idea+1)%photos[stopIndex].ideas.length;
+ paint();
+};
+$('#write').onclick=()=>{
+ const n=notes[stopIndex];n.custom=!n.custom;chooseShot(stopIndex);
+ if(n.custom)draft.focus();
+};
+draft.oninput=()=>{
+ notes[stopIndex].value=draft.value;$('#chars').textContent=draft.value.length+' / 96';paint();
+};
+$('#fromalbum').onclick=()=>{
+ const i=slide;album.close();chooseShot(i);
+ panelCard.focus({preventScroll:true});panelCard.scrollIntoView({block:'start'});
+};
+async function copyRequest(){
+ try{await navigator.clipboard.writeText(requestText());feedback.textContent='Copied. Paste your request into a message to Anthony.'}
+ catch{
+  const input=$('#manualcopy');input.value=requestText();
+  $('#copydialog').showModal();input.select();input.setSelectionRange(0,input.value.length);
  }
 }
-function stop(){
- clearInterval(poll);playing=false;
- if(bus){const old=bus;old.gain.setTargetAtTime(0,context.currentTime,.015);setTimeout(()=>old.disconnect(),100);bus=null}
- status()
-}
-async function play(i){
- if(playing&&idx===i){stop();return}
- if(playing)stop();
+send.onclick=async()=>{
+ if(send.dataset.mode==='copy')return copyRequest();
  try{
- if(!context){context=new (window.AudioContext||window.webkitAudioContext)();noise=context.createBuffer(1,context.sampleRate,context.sampleRate);const ch=noise.getChannelData(0);for(let n=0;n<ch.length;n++)ch[n]=Math.random()*2-1}
- const resume=context.resume();idx=i;bus=context.createGain();bus.gain.value=.68;bus.connect(context.destination);
- beat=0;nextAt=context.currentTime+.06;playing=true;status();schedule();poll=setInterval(schedule,55);await resume;
- }catch{stop();$('#audioStatus').textContent='Audio is unavailable in this browser. Try opening the journal in Safari or Chrome.'}
+  const packet=send.dataset.mode==='image'?{files:[cardFile]}:{text:requestText()};
+  await navigator.share(packet);
+ }catch(e){if(e.name!=='AbortError')feedback.textContent='Sharing is unavailable here. Save the image and attach it to your message.'}
+};
+save.onclick=()=>{
+ if(!cardFile)return;
+ const a=document.createElement('a'),url=URL.createObjectURL(cardFile);
+ a.href=url;a.download=cardFile.name;document.body.append(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),60000);
+ feedback.textContent='You can attach that image to a message to Anthony.';
+};
+chooseShot(stopIndex);
+// The editable edition can fetch its route and photos after the initial anchor scroll.
+if(location.hash==='#postcards'){
+ const focusPanel=()=>{if(location.hash==='#postcards')panelCard.scrollIntoView({block:'start',behavior:'instant'})};
+ if(document.fonts)document.fonts.ready.then(focusPanel);
+ else requestAnimationFrame(focusPanel);
 }
-$$('.track').forEach((b,i)=>b.onclick=()=>play(i));
-$('#quickplay').onclick=()=>play(idx);
-window.addEventListener('pagehide',stop);
 };
 content();
 })();

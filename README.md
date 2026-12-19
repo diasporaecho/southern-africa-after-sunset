@@ -8,7 +8,9 @@ The journey starts in Johannesburg, South Africa, then heads to Mauritius and ba
 
 - Tap a country on the cover to read the story. The two South African stories link to each other.
 - Choose a numbered map stop to see the plan. **Print itinerary** opens all six sets of notes with space for handwriting.
-- Enlarge a gallery image, swipe through the six scenes or listen to the four original instrumentals.
+- [Y’all call the shots](https://diasporaecho.github.io/southern-africa-after-sunset/#postcards) lets family and friends pick a photo for Anthony to bring home. Try one of 18 suggestions, or write your own.
+- Save a postcard as a JPEG or share it through your device. Where sharing is unavailable, copy the request into a message. Choosing a photo never sends it automatically.
+- The postcard is made in your browser. Text stays in memory on the page until you choose to copy, save or share it. There is no guestbook or list of submissions.
 
 The cover and gallery are AI-generated illustrations. Some details are kept private for safety.
 
