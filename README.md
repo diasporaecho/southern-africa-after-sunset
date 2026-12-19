@@ -4,6 +4,8 @@ A travel journal for family and friends • December 2026 to January 2027
 
 [Open the illustrated itinerary](https://diasporaecho.github.io/southern-africa-after-sunset/)
 
+[Open the current route: Jozi → Mauritius → Cape Town → Victoria Falls → Chobe → Jozi](https://diasporaecho.github.io/southern-africa-after-sunset/route/)
+
 Start in Johannesburg for New Year’s Eve, see Victoria Falls from both sides, and explore the Chobe River and the Okavango Delta. The dotted line marks a possible trip to Mauritius.
 
 ## Inside the journal

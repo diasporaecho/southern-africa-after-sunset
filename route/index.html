@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Route · Southern Africa After Sunset</title>
+<meta name="description" content="Jozi at midnight, Mauritius light, Cape Town cold water and the smoke that thunders. Anthony “Kwame” Durham’s Southern Africa route.">
+<meta name="theme-color" content="#0A0908">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Southern Africa After Sunset · The Route">
+<meta property="og:description" content="Jozi → Mauritius → Cape Town → Victoria Falls → Chobe → Jozi.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600&family=Great+Vibes&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+:root{
+  --void:#0A0908;--brass:#C8A464;--bone:#F0E6D2;--marigold:#E9861A;
+  --glass:rgba(240,230,210,.05);--line:rgba(200,164,100,.35);--muted:rgba(240,230,210,.68);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--void);color:var(--bone);font:16px/1.6 Inter,system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+.orb{position:fixed;border-radius:50%;filter:blur(80px);opacity:.28;pointer-events:none;z-index:0;animation:drift 26s ease-in-out infinite alternate}
+.orb.a{width:420px;height:420px;background:var(--marigold);top:-140px;right:-120px}
+.orb.b{width:360px;height:360px;background:var(--brass);bottom:-160px;left:-140px;animation-duration:34s}
+@keyframes drift{to{transform:translate(-60px,50px) scale(1.12)}}
+@media (prefers-reduced-motion:reduce){.orb{animation:none}}
+main{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:28px 20px 64px}
+.sig{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.sig .name{font-family:"Great Vibes",cursive;font-size:28px;color:var(--brass)}
+.brand{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--line);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.brand b{color:var(--marigold)}
+header.hero{padding:44px 0 28px}
+.kicker{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
+h1{font-family:Fraunces,serif;font-weight:300;font-size:clamp(40px,9vw,72px);line-height:1.02;margin:12px 0 16px}
+h1 em{font-style:italic;color:var(--marigold)}
+.tagline{font-family:Fraunces,serif;font-size:clamp(18px,3.6vw,22px);color:var(--muted);max-width:36ch}
+.chain{margin-top:22px;font-family:"Space Mono",monospace;font-size:13px;color:var(--brass);line-height:1.9}
+.chain span{color:var(--bone)}
+h2{font-family:Fraunces,serif;font-weight:600;font-size:26px;margin:44px 0 16px}
+h2 small{display:block;font-family:"Space Mono",monospace;font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:6px}
+.panel{background:var(--glass);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+#map{height:420px;border-radius:18px;overflow:hidden}
+.leaflet-container{background:#121110;font-family:Inter,sans-serif}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#16130f;color:var(--bone);border:1px solid var(--line)}
+.leaflet-popup-content b{font-family:Fraunces,serif;font-size:16px;color:var(--brass)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-family:"Space Mono",monospace;font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.legend i{display:inline-block;width:26px;height:0;border-top:2px solid var(--marigold);vertical-align:middle;margin-right:8px}
+.legend i.road{border-top:2px dashed var(--bone)}
+/* route card spine */
+.spine{position:relative;padding:8px 0 8px 34px}
+.spine::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:1px;background:var(--line)}
+.stop{position:relative;padding:18px 20px;margin-bottom:12px}
+.stop::before{content:"";position:absolute;left:-29px;top:24px;width:12px;height:12px;border-radius:50%;background:var(--void);border:2px solid var(--brass)}
+.stop.hi::before{background:var(--marigold);border-color:var(--marigold);box-shadow:0 0 14px var(--marigold)}
+.stop .ch{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.stop h3{font-family:Fraunces,serif;font-weight:600;font-size:22px;margin:4px 0 6px}
+.stop p{color:var(--muted);font-size:15px}
+.stop ul{list-style:none;margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+.stop li{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--bone)}
+.seg{position:relative;margin:0 0 12px;font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--marigold);padding-left:4px}
+.seg.road{color:var(--bone);opacity:.75}
+.seg::before{content:"";position:absolute;left:-23px;top:-2px;bottom:-2px;border-left:2px solid var(--marigold)}
+.seg.road::before{border-left:2px dashed var(--bone)}
+.later{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.later .panel{padding:18px 20px}
+.later h3{font-family:Fraunces,serif;font-size:19px;margin-bottom:4px}
+.later p{color:var(--muted);font-size:14px}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--brass),transparent);margin:48px 0 20px;opacity:.6}
+footer{font-size:13px;color:var(--muted);text-align:center}
+footer a{color:var(--brass)}
+footer .mono{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-top:10px;display:block}
+</style>
+</head>
+<body>
+<div class="orb a"></div><div class="orb b"></div>
+<main>
+  <div class="sig">
+    <span class="name">Anthony “Kwame” Durham</span>
+    <span class="brand">½ Man <b>½</b> Amazing</span>
+  </div>
+
+  <header class="hero">
+    <div class="kicker">Southern Africa After Sunset · The Route</div>
+    <h1>Jozi at midnight. <em>Island light.</em> The smoke that thunders.</h1>
+    <p class="tagline">Far Rock kid, five stops, one Southern Africa run. Ring in the year in Jozi, chase the Indian Ocean, then take it to the edge of the Zambezi.</p>
+    <p class="chain"><span>Johannesburg</span> → <span>Mauritius</span> → <span>Cape Town</span> → <span>Victoria Falls</span> → <span>Chobe</span> → <span>Johannesburg</span></p>
+  </header>
+
+  <h2><small>The map</small>Follow the line</h2>
+  <div class="panel"><div id="map" role="img" aria-label="Map of the route from Johannesburg to Mauritius, Cape Town, Victoria Falls, Chobe and back to Johannesburg"></div></div>
+  <div class="legend"><span><i></i>Flight</span><span><i class="road"></i>Road · day trip</span></div>
+
+  <h2><small>The route card</small>Six chapters</h2>
+  <div class="spine">
+    <div class="seg">✈ Touchdown · Johannesburg</div>
+    <article class="stop panel hi">
+      <div class="ch">Chapter I · New Year’s</div>
+      <h3>Johannesburg</h3>
+      <p>Count it down in Jozi. Then the real Joburg: Alexandra’s streets and Sophiatown’s history, the neighborhoods behind the music and the struggle.</p>
+      <ul><li>New Year’s Eve</li><li>Alexandra</li><li>Sophiatown</li></ul>
+    </article>
+
+    <div class="seg">✈ Over the Indian Ocean</div>
+    <article class="stop panel">
+      <div class="ch">Chapter II · Island light</div>
+      <h3>Mauritius</h3>
+      <p>Lagoon mornings on the northwest coast, then Le Morne, the mountain where people who escaped slavery made their stand. Chamarel’s colored earth, and dholl puri at the Port Louis market.</p>
+      <ul><li>Le Morne</li><li>Chamarel</li><li>Port Louis street food</li><li>Snorkel the lagoon</li></ul>
+    </article>
+
+    <div class="seg">✈ Island to the Cape</div>
+    <article class="stop panel">
+      <div class="ch">Chapter III · Cold water, warm city</div>
+      <h3>Cape Town</h3>
+      <p>Back in the Mother City. Down into the cage at Gansbaai with the great whites, then Langa, the city’s oldest township, for culture with no filter.</p>
+      <ul><li>Shark cage dive</li><li>Langa</li><li>Table Mountain light</li></ul>
+    </article>
+
+    <div class="seg">✈ North to the Zambezi</div>
+    <article class="stop panel hi">
+      <div class="ch">Chapter IV · Mosi-oa-Tunya</div>
+      <h3>Victoria Falls</h3>
+      <p>The smoke that thunders, seen from both sides: Zimbabwe and Zambia, one river, two views. Rainy season means the flow is building.</p>
+      <ul><li>Zimbabwe side</li><li>Zambia side</li><li>Zambezi sundown</li></ul>
+    </article>
+
+    <div class="seg road">⛟ Over the border · day trip</div>
+    <article class="stop panel">
+      <div class="ch">Chapter V · River day</div>
+      <h3>Chobe, Botswana</h3>
+      <p>Cross into Botswana for the Chobe River: elephants at the water’s edge, hippos, crocs and a sky full of birds, then back to the Falls by dark.</p>
+      <ul><li>River cruise</li><li>Game drive</li><li>Four-country corner</li></ul>
+    </article>
+
+    <div class="seg">✈ Back to Jozi</div>
+    <article class="stop panel">
+      <div class="ch">Chapter VI · Send-off</div>
+      <h3>Johannesburg</h3>
+      <p>Full circle. One last plate, one last sunset over the city, then the long flight home with the camera roll full.</p>
+      <ul><li>Last night out</li><li>Wheels up</li></ul>
+    </article>
+  </div>
+
+  <h2><small>Saved for later</small>Next run</h2>
+  <div class="later">
+    <div class="panel"><h3>Okavango Delta</h3><p>Saving the Delta for flood season, when the mokoro channels run full and the animals crowd the water. It deserves the real version.</p></div>
+    <div class="panel"><h3>Durban</h3><p>Bunny chow and the Golden Mile will have to wait. Next time.</p></div>
+  </div>
+
+  <div class="rule"></div>
+  <footer>
+    <p><a href="../">Open the illustrated family journal →</a></p>
+    <p>Some details are kept private for safety.</p>
+    <span class="mono">½ Man ½ Amazing · Southern Africa After Sunset</span>
+  </footer>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+(function(){
+  if(!window.L){document.getElementById('map').innerHTML='<p style="padding:24px;color:#F0E6D2">Map couldn’t load. The route card below has every stop.</p>';return;}
+  var stops=[
+    {n:"Johannesburg",c:[-26.2041,28.0473],t:"New Year’s Eve · Alexandra · Sophiatown"},
+    {n:"Mauritius",c:[-20.25,57.55],t:"Le Morne · Chamarel · Port Louis"},
+    {n:"Cape Town",c:[-33.9249,18.4241],t:"Gansbaai sharks · Langa"},
+    {n:"Victoria Falls",c:[-17.9243,25.8572],t:"Both sides of Mosi-oa-Tunya"},
+    {n:"Chobe",c:[-17.80,25.15],t:"River day trip from the Falls"}
+  ];
+  var map=L.map('map',{scrollWheelZoom:false,attributionControl:true});
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
+    maxZoom:10,attribution:'&copy; OpenStreetMap contributors &copy; CARTO'
+  }).addTo(map);
+  var flight={color:'#E9861A',weight:2,opacity:.9};
+  var road={color:'#F0E6D2',weight:2,opacity:.8,dashArray:'6 6'};
+  var J=stops[0].c,M=stops[1].c,C=stops[2].c,V=stops[3].c,B=stops[4].c;
+  function arc(a,b){ // gentle curve for flight legs
+    var pts=[],mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,dx=b[1]-a[1],dy=b[0]-a[0],k=.18;
+    var cx=mx+dx*k,cy=my-dy*k;
+    for(var i=0;i<=24;i++){var t=i/24,u=1-t;pts.push([u*u*a[0]+2*u*t*cx+t*t*b[0],u*u*a[1]+2*u*t*cy+t*t*b[1]]);}
+    return pts;
+  }
+  [[J,M],[M,C],[C,V],[V,J]].forEach(function(p){L.polyline(arc(p[0],p[1]),flight).addTo(map);});
+  L.polyline([V,B],road).addTo(map);
+  stops.forEach(function(s,i){
+    L.circleMarker(s.c,{radius:7,color:'#C8A464',weight:2,fillColor:i===0||i===3?'#E9861A':'#0A0908',fillOpacity:1})
+     .addTo(map).bindPopup('<b>'+s.n+'</b><br>'+s.t);
+  });
+  map.fitBounds(L.latLngBounds(stops.map(function(s){return s.c;})),{padding:[28,28]});
+})();
+</script>
+</body>
+</html>
