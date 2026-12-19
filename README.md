@@ -4,7 +4,9 @@
 
 A travel journal for family and friends • December 2026 to January 2027
 
-Start in Johannesburg, visit Victoria Falls with day trips to Livingstone and Chobe, then fly to Cape Town.
+[Open the current route: Jozi → Mauritius → Cape Town → Victoria Falls → Chobe → Jozi](https://diasporaecho.github.io/southern-africa-after-sunset/route/)
+
+The home page tells a different version of the journey. It starts in Johannesburg, continues to Victoria Falls with day trips to Livingstone and Chobe, then heads to Cape Town.
 
 Swipe through the five cover scenes, explore the itinerary and hear the four original instrumentals. The dotted line on the map marks a proposed visit to Mauritius. **Print itinerary** opens all the destination notes for paper review.
 
