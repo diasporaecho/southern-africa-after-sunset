@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0A0908">
 <meta name="referrer" content="no-referrer">
 <meta property="og:title" content="Southern Africa After Sunset · The Route">
-<meta property="og:description" content="Jozi → Mauritius → Cape Town → Victoria Falls → Chobe → Jozi.">
+<meta property="og:description" content="Johannesburg, Mauritius, Cape Town and Victoria Falls, then back to Johannesburg. Two day trips from Zimbabwe take me to Zambia and Botswana.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,7 +38,11 @@ h1{font-family:Fraunces,serif;font-weight:300;font-size:clamp(40px,9vw,72px);lin
 h1 em{font-style:italic;color:var(--marigold)}
 .tagline{font-family:Fraunces,serif;font-size:clamp(18px,3.6vw,22px);color:var(--muted);max-width:36ch}
 .chain{margin-top:22px;font-family:"Space Mono",monospace;font-size:13px;color:var(--brass);line-height:1.9}
-.chain span{color:var(--bone)}
+.chain span,.daylinks span{color:var(--bone)}
+.daylinks{margin-top:14px;font-size:.95rem;line-height:1.75;color:var(--brass)}
+.legend{padding-bottom:4px}
+#map{isolation:isolate}
+footer a{display:inline-block;margin:0 0 16px;text-underline-offset:.32em}
 h2{font-family:Fraunces,serif;font-weight:600;font-size:26px;margin:44px 0 16px}
 h2 small{display:block;font-family:"Space Mono",monospace;font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:6px}
 .panel{background:var(--glass);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
@@ -73,6 +77,19 @@ h2 small{display:block;font-family:"Space Mono",monospace;font-weight:400;font-s
 footer{font-size:13px;color:var(--muted);text-align:center}
 footer a{color:var(--brass)}
 footer .mono{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-top:10px;display:block}
+.branches{margin:24px 0;padding:24px}
+.branches h2{margin:0 0 7px}
+.branches p{color:var(--muted);font-size:15px}
+.diagram{display:grid;grid-template-columns:1fr 1fr 1fr;position:relative;margin:24px 0 8px;text-align:center}
+.diagram div{padding-top:78px}
+.diagram .hub{padding-top:39px}
+.diagram svg{position:absolute;top:0;left:0;width:100%;height:66px}
+.diagram b{display:block;font:600 clamp(15px,2.4vw,21px)/1.25 Fraunces,Georgia,serif}
+.diagram span{display:block;margin-top:6px;font-size:13px;color:var(--brass)}
+@media(max-width:520px){.branches{padding:18px 10px}.branches h2,.branches p{padding-inline:6px}.diagram b{font-size:clamp(.75rem,3.35vw,1rem)}.diagram span{font-size:.765rem}.diagram .hub{padding-top:35px}.diagram div{padding-top:86px}}
+.leaflet-tooltip.label{background:#080807e3;font:500 12px/1.25 Inter,sans-serif;color:#fff3d7;box-shadow:none;border:none;padding:4px 6px}
+.leaflet-tooltip.label::before{display:none}
+@media(max-width:585px){.leaflet-tooltip.label{font-size:10px}}
 </style>
 </head>
 <body>
@@ -86,60 +103,83 @@ footer .mono{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1
   <header class="hero">
     <div class="kicker">Southern Africa After Sunset · The Route</div>
     <h1>Jozi at midnight. <em>Island light.</em> The smoke that thunders.</h1>
-    <p class="tagline">Far Rock kid, five stops, one Southern Africa run. Ring in the year in Jozi, chase the Indian Ocean, then take it to the edge of the Zambezi.</p>
-    <p class="chain"><span>Johannesburg</span> → <span>Mauritius</span> → <span>Cape Town</span> → <span>Victoria Falls</span> → <span>Chobe</span> → <span>Johannesburg</span></p>
+    <p class="tagline">Far Rock kid, five countries, one Southern Africa run. Ring in the year in Jozi, chase the Indian Ocean, then take it to the edge of the Zambezi.</p>
+    <p class="chain"><span>Johannesburg</span> → <span>Mauritius</span> → <span>Cape Town</span> → <span>Victoria Falls</span> → <span>Johannesburg</span></p>
+    <p class="daylinks">Two separate day trips from Victoria Falls, Zimbabwe<br><span>Livingstone, Zambia</span> &nbsp;·&nbsp; <span>Chobe, Botswana</span></p>
   </header>
 
   <h2><small>The map</small>Follow the line</h2>
-  <div class="panel"><div id="map" role="img" aria-label="Map of the route from Johannesburg to Mauritius, Cape Town, Victoria Falls, Chobe and back to Johannesburg"></div></div>
-  <div class="legend"><span><i></i>Flight</span><span><i class="road"></i>Road · day trip</span></div>
+  <div class="panel"><div id="map" role="img" aria-label="From Johannesburg to Mauritius, Cape Town and Victoria Falls, Zimbabwe, then back to Johannesburg. Two separate round trips from Victoria Falls to Livingstone and Chobe."></div></div>
+  <div class="legend"><span><i></i>Flight</span><span><i class="road"></i>Return road trips</span></div>
 
-  <h2><small>The route card</small>Six chapters</h2>
+  <section class="branches panel" aria-label="Two round trips from Victoria Falls">
+    <h2><small>From Victoria Falls town</small>Two days, two borders</h2>
+    <p>Both mornings start in Zimbabwe. Both nights end there, too.</p>
+    <div class="diagram">
+     <svg viewBox="0 0 600 66" aria-hidden="true" preserveAspectRatio="none">
+      <path d="M100 60Q100 20 282 20M318 20Q500 20 500 60" fill="none" stroke="#e2c9a1" stroke-width="2" stroke-dasharray="6 6"/>
+      <g fill="#171512" stroke="#e2c9a1" stroke-width="2"><circle cx="100" cy="57" r="6"/><circle cx="500" cy="57" r="6"/></g>
+      <circle cx="300" cy="20" r="9" fill="#e9861a" stroke="#f0e6d2" stroke-width="1.5"/>
+     </svg>
+     <div><b>Chobe</b><span>Botswana</span></div>
+     <div class="hub"><b>Victoria Falls</b><span>Zimbabwe</span></div>
+     <div><b>Livingstone</b><span>Zambia</span></div>
+    </div>
+  </section>
+  <h2><small>The route card</small>Six stops and a homecoming</h2>
   <div class="spine">
     <div class="seg">✈ Touchdown · Johannesburg</div>
     <article class="stop panel hi">
       <div class="ch">Chapter I · New Year’s</div>
-      <h3>Johannesburg</h3>
-      <p>Count it down in Jozi. Then the real Joburg: Alexandra’s streets and Sophiatown’s history, the neighborhoods behind the music and the struggle.</p>
-      <ul><li>New Year’s Eve</li><li>Alexandra</li><li>Sophiatown</li></ul>
+      <h3>Johannesburg, South Africa</h3>
+      <p>I’d love a walk through Sophiatown with a local guide to hear about the jazz clubs people remember. Then dinner in Rosebank and a New Year’s countdown above the city if I can get a table.</p>
+      <ul><li>New Year’s Eve</li><li>Rosebank</li><li>Sophiatown</li></ul>
     </article>
 
     <div class="seg">✈ Over the Indian Ocean</div>
     <article class="stop panel">
       <div class="ch">Chapter II · Island light</div>
       <h3>Mauritius</h3>
-      <p>Lagoon mornings on the northwest coast, then Le Morne, the mountain where people who escaped slavery made their stand. Chamarel’s colored earth, and dholl puri at the Port Louis market.</p>
+      <p>A swim on the northwest coast, then a day in the southwest for Chamarel and Le Morne, where people escaping slavery found refuge. In Port Louis, I’m looking for a good dholl puri.</p>
       <ul><li>Le Morne</li><li>Chamarel</li><li>Port Louis street food</li><li>Snorkel the lagoon</li></ul>
     </article>
 
     <div class="seg">✈ Island to the Cape</div>
     <article class="stop panel">
       <div class="ch">Chapter III · Cold water, warm city</div>
-      <h3>Cape Town</h3>
-      <p>Back in the Mother City. Down into the cage at Gansbaai with the great whites, then Langa, the city’s oldest township, for culture with no filter.</p>
-      <ul><li>Shark cage dive</li><li>Langa</li><li>Table Mountain light</li></ul>
+      <h3>Cape Town, South Africa</h3>
+      <p>A full day out to Gansbaai for another shark cage dive if the sea cooperates. What swims by is up to the sharks. Back in Cape Town, I’m hoping for a guided morning hike on Lion’s Head and a sunset at Camps Bay.</p>
+      <ul><li>Shark cage dive</li><li>Lion’s Head</li><li>Camps Bay</li></ul>
     </article>
 
     <div class="seg">✈ North to the Zambezi</div>
     <article class="stop panel hi">
       <div class="ch">Chapter IV · Mosi-oa-Tunya</div>
-      <h3>Victoria Falls</h3>
-      <p>The smoke that thunders, seen from both sides: Zimbabwe and Zambia, one river, two views. Rainy season means the flow is building.</p>
-      <ul><li>Zimbabwe side</li><li>Zambia side</li><li>Zambezi sundown</li></ul>
+      <h3>Victoria Falls, Zimbabwe</h3>
+      <p>Victoria Falls town is my base for the rainforest walk, a sunset on the Zambezi and two day trips. I’ll come back to Zimbabwe after each one.</p>
+      <ul><li>Rainforest trail</li><li>Zambezi sundown</li></ul>
     </article>
 
-    <div class="seg road">⛟ Over the border · day trip</div>
+    <div class="seg road">Zimbabwe ↔ Zambia · Day trip</div>
     <article class="stop panel">
-      <div class="ch">Chapter V · River day</div>
+      <div class="ch">Chapter V · Above the gorge</div>
+      <h3>Livingstone, Zambia</h3>
+      <p>Over the bridge for the Zambian side of the Falls. If the weather holds, I’ll see the river from an open-air microlight before heading back to Victoria Falls town.</p>
+      <ul><li>Zambian viewpoints</li><li>Microlight flight</li></ul>
+    </article>
+
+    <div class="seg road">Zimbabwe ↔ Botswana · Day trip</div>
+    <article class="stop panel">
+      <div class="ch">Chapter VI · River day</div>
       <h3>Chobe, Botswana</h3>
-      <p>Cross into Botswana for the Chobe River: elephants at the water’s edge, hippos, crocs and a sky full of birds, then back to the Falls by dark.</p>
-      <ul><li>River cruise</li><li>Game drive</li><li>Four-country corner</li></ul>
+      <p>From Victoria Falls through Kazungula to Kasane for a boat safari and game drive. I’ll be looking for elephants at the water’s edge, then heading back to Zimbabwe that evening.</p>
+      <ul><li>River cruise</li><li>Game drive</li><li>Kasane</li></ul>
     </article>
 
-    <div class="seg">✈ Back to Jozi</div>
+    <div class="seg">✈ Victoria Falls to Jozi</div>
     <article class="stop panel">
-      <div class="ch">Chapter VI · Send-off</div>
-      <h3>Johannesburg</h3>
+      <div class="ch">Chapter VII · Send-off</div>
+      <h3>Johannesburg, South Africa</h3>
       <p>Full circle. One last plate, one last sunset over the city, then the long flight home with the camera roll full.</p>
       <ul><li>Last night out</li><li>Wheels up</li></ul>
     </article>
@@ -147,13 +187,13 @@ footer .mono{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1
 
   <h2><small>Saved for later</small>Next run</h2>
   <div class="later">
-    <div class="panel"><h3>Okavango Delta</h3><p>Saving the Delta for flood season, when the mokoro channels run full and the animals crowd the water. It deserves the real version.</p></div>
+    <div class="panel"><h3>Okavango Delta</h3><p>I want to give the Delta a trip of its own and time a mokoro ride around the water levels.</p></div>
     <div class="panel"><h3>Durban</h3><p>Bunny chow and the Golden Mile will have to wait. Next time.</p></div>
   </div>
 
   <div class="rule"></div>
   <footer>
-    <p>Some details are kept private for safety.</p>
+    <a href="../#chronicles">The Bucket Hat Chronicles →</a><p>Some details are kept private for safety.</p>
     <span class="mono">½ Man ½ Amazing · Southern Africa After Sunset</span>
   </footer>
 </main>
@@ -163,11 +203,12 @@ footer .mono{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1
 (function(){
   if(!window.L){document.getElementById('map').innerHTML='<p style="padding:24px;color:#F0E6D2">Map couldn’t load. The route card below has every stop.</p>';return;}
   var stops=[
-    {n:"Johannesburg",c:[-26.2041,28.0473],t:"New Year’s Eve · Alexandra · Sophiatown"},
+    {n:"Johannesburg, South Africa",c:[-26.2041,28.0473],t:"New Year’s Eve · Rosebank · Sophiatown"},
     {n:"Mauritius",c:[-20.25,57.55],t:"Le Morne · Chamarel · Port Louis"},
-    {n:"Cape Town",c:[-33.9249,18.4241],t:"Gansbaai sharks · Langa"},
-    {n:"Victoria Falls",c:[-17.9243,25.8572],t:"Both sides of Mosi-oa-Tunya"},
-    {n:"Chobe",c:[-17.80,25.15],t:"River day trip from the Falls"}
+    {n:"Cape Town, South Africa",c:[-33.9249,18.4241],t:"Gansbaai · Lion’s Head · Camps Bay"},
+    {n:"Victoria Falls, Zimbabwe",c:[-17.933,25.833],t:"Road trips to Livingstone in Zambia and Chobe in Botswana"},
+    {n:"Livingstone, Zambia",c:[-17.842,25.854],t:"Day trip from Victoria Falls and back"},
+    {n:"Kasane, Botswana",c:[-17.80,25.15],t:"Chobe day trip from Victoria Falls and back"}
   ];
   var map=L.map('map',{scrollWheelZoom:false,attributionControl:true});
   // Esri dark canvas (no API key); falls back to OpenStreetMap if it fails
@@ -180,7 +221,7 @@ footer .mono{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1
   });
   var flight={color:'#E9861A',weight:2,opacity:.9};
   var road={color:'#F0E6D2',weight:2,opacity:.8,dashArray:'6 6'};
-  var J=stops[0].c,M=stops[1].c,C=stops[2].c,V=stops[3].c,B=stops[4].c;
+  var J=stops[0].c,M=stops[1].c,C=stops[2].c,V=stops[3].c,Z=stops[4].c,B=stops[5].c;
   function arc(a,b){ // gentle curve for flight legs
     var pts=[],mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,dx=b[1]-a[1],dy=b[0]-a[0],k=.18;
     var cx=mx+dx*k,cy=my-dy*k;
@@ -188,12 +229,19 @@ footer .mono{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1
     return pts;
   }
   [[J,M],[M,C],[C,V],[V,J]].forEach(function(p){L.polyline(arc(p[0],p[1]),flight).addTo(map);});
-  L.polyline([V,B],road).addTo(map);
-  stops.forEach(function(s,i){
-    L.circleMarker(s.c,{radius:7,color:'#C8A464',weight:2,fillColor:i===0||i===3?'#E9861A':'#0A0908',fillOpacity:1})
+  L.polyline([V,[-17.93,25.40],[-17.814,25.266],B],road).addTo(map);
+  L.polyline([V,[-17.9283,25.8572],[-17.917,25.867],Z],road).addTo(map);
+  [0,1,2,4,5,3].forEach(function(i){
+    var s=stops[i];
+    var dot=L.circleMarker(s.c,{radius:7,color:'#C8A464',weight:2,fillColor:i===0||i===3?'#E9861A':'#0A0908',fillOpacity:1})
      .addTo(map).bindPopup('<b>'+s.n+'</b><br>'+s.t);
+    if(i<4){
+      var label=['Jozi','Mauritius','Cape Town','Victoria Falls'][i];
+      var side=['right','left','right','right'][i];
+      dot.bindTooltip(label,{permanent:true,direction:side,className:'label',offset:[side==='left'?-5:5,0]});
+    }
   });
-  map.fitBounds(L.latLngBounds(stops.map(function(s){return s.c;})),{padding:[28,28]});
+  map.fitBounds(L.latLngBounds(stops.map(function(s){return s.c;}).concat([[0,0],[1,2],[2,3],[3,0]].flatMap(function(p){return arc(stops[p[0]].c,stops[p[1]].c);}))),{padding:[28,28]});
 })();
 </script>
 </body>
