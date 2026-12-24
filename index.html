@@ -677,7 +677,7 @@ function enlarge(i){
  slide=wrap(i);const p=photos[slide];
  $('#big').src=src(p);$('#big').alt=p.alt;
  $('#description').textContent=p.name+'  ·  '+p.caption;
- $('#num').textContent=num(slide)+' / '+num(photos.length-1)+(p.photo?'':'   ·   AI-generated preview');
+ $('#num').textContent=num(slide)+' / '+num(photos.length-1);
  if (!album.open)album.showModal();
 }
 function allowSwipe(el,step){
@@ -836,7 +836,7 @@ function sketch(i,img){
  ink.strokeStyle='#83a5a6';ink.lineWidth=2;ink.beginPath();ink.moveTo(76,1144);ink.lineTo(1524,1144);ink.stroke();
  ink.fillStyle='#245569';
  label('SOUTHERN AFRICA AFTER SUNSET',78,1201,27,3.6);
- label(p.photo?'PHOTO REQUEST': 'AI PREVIEW',1520,1201,26,3.2,'right');
+ label(p.photo?'PHOTO REQUEST': 'ILLUSTRATED POSTCARD',1520,1201,26,3.2,'right');
  ink.restore();
 }
 async function paint(){
