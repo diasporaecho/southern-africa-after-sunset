@@ -1,0 +1,271 @@
+{
+  "title": "Southern Africa After Sunset",
+  "season": "December 2026 – January 2027",
+  "countries": [
+    "South Africa",
+    "Namibia",
+    "Zimbabwe",
+    "Zambia",
+    "Botswana"
+  ],
+  "route": [
+    {
+      "city": "Johannesburg",
+      "country": "South Africa",
+      "area": "Rosebank",
+      "title": "Midnight in Jozi",
+      "flow": "Start and finish in Johannesburg",
+      "vibe": "Rosebank is familiar territory. This time I’m planning a little art, some music history and a seat above the city when the clock hits twelve.",
+      "moment": "An afternoon of galleries around Keyes Art Mile, then dinner in Rosebank.",
+      "shot": "Catch the skyline just as the windows light up.",
+      "evening": "I’m hoping for a rooftop table where I can sit and talk over dinner, then stay for midnight.",
+      "wow": "Counting down to a new year in Johannesburg.",
+      "art": "jozi",
+      "pin": [
+        303,
+        318
+      ],
+      "label": [
+        361,
+        354
+      ],
+      "map": "Jozi",
+      "paragraphs": [
+        "Give me a good dinner, a little amapiano and a rooftop table where I can still hear the person next to me. If I catch some fireworks over Johannesburg at midnight, that’s my kind of New Year’s Eve.",
+        "Growing up in Queens, I know how much a neighborhood can shape the sound of a city. In Sophiatown I want to hear about Miriam Makeba, Hugh Masekela and the music people made there before apartheid forced families from their homes."
+      ],
+      "summary": "Sophiatown’s music history and New Year’s Eve on a rooftop",
+      "key": "johannesburg"
+    },
+    {
+      "city": "Swakopmund & Walvis Bay",
+      "country": "Namibia",
+      "area": "The Namib coast",
+      "title": "Where the desert meets the sea",
+      "flow": "Johannesburg to Namibia",
+      "vibe": "Four nights on the Namib Coast, where the desert rolls straight into the Atlantic. I’m here for the dunes, wildlife and golden light.",
+      "moment": "A guided 4×4 adventure to Sandwich Harbour, then a marine excursion near Walvis Bay.",
+      "shot": "The dramatic meeting of the Namib dunes and the Atlantic.",
+      "evening": "An oceanfront sunset in Swakopmund.",
+      "wow": "Looking down from the dunes over the Atlantic at Sandwich Harbour.",
+      "art": "namibia",
+      "pin": [
+        53,
+        262
+      ],
+      "label": [
+        145,
+        252
+      ],
+      "map": "Swakopmund",
+      "paragraphs": [
+        "I’ve been to South Africa before, but Namibia is a new chapter. I want to see those huge dunes at Sandwich Harbour drop into the Atlantic. From Swakopmund I’ll head into the desert with a guide and look for flamingos, seals and dolphins near Walvis Bay.",
+        "And yes, I’m putting the bucket hat in the picture. Dunes by day, oceanfront sunsets by evening. That sounds like my kind of trip."
+      ],
+      "summary": "Sandwich Harbour dunes, marine wildlife and Swakopmund sunsets",
+      "key": "namibia"
+    },
+    {
+      "city": "Cape Town",
+      "country": "South Africa",
+      "area": "V&A Waterfront",
+      "title": "Back in the cage",
+      "flow": "Namibia to Cape Town",
+      "vibe": "Four nights in Cape Town: another shark cage dive, wine country, a guided morning hike and Clifton Beach.",
+      "moment": "A day in the Cape Winelands, with time to enjoy the mountains and vineyards.",
+      "shot": "Lion’s Head at first light and the white sand of Clifton 4th Beach.",
+      "evening": "An afternoon at Clifton Beach followed by a Camps Bay sunset.",
+      "wow": "Another shark cage dive off Gansbaai, if the sea cooperates. I’m setting aside a full day for it.",
+      "art": "cape",
+      "pin": [
+        110,
+        425
+      ],
+      "label": [
+        76,
+        354
+      ],
+      "map": "Cape Town",
+      "paragraphs": [
+        "Y’all remember that shark cage diving video from my last trip to South Africa? Well, I’m going back. If the sea cooperates, I’m setting aside a whole day for another trip out of Gansbaai.",
+        "I’ve added another night in the Cape for the Winelands, Lion’s Head and an actual beach afternoon at Clifton. Then I want to catch golden hour over the Atlantic at Camps Bay."
+      ],
+      "summary": "Shark cage diving, Winelands, Lion’s Head and Clifton Beach",
+      "key": "cape-town"
+    },
+    {
+      "city": "Victoria Falls",
+      "country": "Zimbabwe",
+      "area": "Victoria Falls town",
+      "title": "Before I see the water",
+      "flow": "Cape Town to Victoria Falls, Zimbabwe",
+      "vibe": "I want to hear the Falls before I see them. On the Zimbabwe side, I’ll follow the rainforest path and stop wherever the spray opens up a view.",
+      "moment": "Look for stone carvings in town and meet a local sculptor if I get the chance.",
+      "shot": "A rainbow in the spray, if the sun and mist line up.",
+      "evening": "A Zambezi sunset cruise is optional if the Falls visit fits first.",
+      "wow": "Standing close enough for the sound to drown out the whole conversation.",
+      "art": "falls",
+      "pin": [
+        316,
+        184
+      ],
+      "label": [
+        449,
+        188
+      ],
+      "map": "Victoria Falls",
+      "paragraphs": [
+        "I keep thinking about the walk through the rainforest on the Zimbabwe side. How far away will I be when I first hear Victoria Falls? I’m bringing the camera, but I want to stand there for a minute and just listen.",
+        "I’ll make time for the Zimbabwe-side walk before crossing to Zambia and taking a separate day trip to Chobe. A Zambezi sunset cruise is a bonus if time allows."
+      ],
+      "summary": "A rainforest walk in the spray of the Falls",
+      "key": "victoria-falls"
+    },
+    {
+      "city": "Livingstone",
+      "country": "Zambia",
+      "area": "Day trip from Zimbabwe",
+      "title": "Just me and the pilot",
+      "flow": "Day trip to Livingstone, Zambia, then back to Zimbabwe",
+      "vibe": "Same waterfall, a whole new angle. I want to see the gorge from Zambia and, weather permitting, take a microlight flight over the Zambezi.",
+      "moment": "Make time for a Zambian lunch in Livingstone after the viewpoints.",
+      "shot": "The bridge framed by the two sides of the gorge.",
+      "evening": "Back on the Zimbabwe side for dinner.",
+      "wow": "Following the river from above in an open-air microlight.",
+      "art": "flight",
+      "pin": [
+        342,
+        151
+      ],
+      "label": [
+        417,
+        88
+      ],
+      "map": "Livingstone",
+      "paragraphs": [
+        "On the Zambia side I want to see the bridge from the gorge, then get a whole different perspective. If the weather holds, I’m going up in an open-air microlight out of Livingstone.",
+        "From the ground I can only see part of the Falls at once. From up there, I want to pick out the little islands in the Zambezi and follow the water right up to the drop."
+      ],
+      "summary": "The Zambian viewpoints and a microlight flight over the Falls",
+      "key": "livingstone"
+    },
+    {
+      "city": "Chobe & Kasane",
+      "country": "Botswana",
+      "area": "Day safari from Victoria Falls",
+      "title": "The shot I’m waiting for",
+      "flow": "Day safari from Victoria Falls, then back to Zimbabwe before the return to Johannesburg",
+      "vibe": "One day in Botswana, two ways to look for wildlife. I’m hoping to spot elephants on the bank, hippos in the water and a fish eagle overhead.",
+      "moment": "Break for lunch around Kasane between the river and the drive.",
+      "shot": "An elephant’s reflection broken up by the ripples.",
+      "evening": "Back in Victoria Falls, pick out a favorite photo before heading home through Jozi.",
+      "wow": "Seeing the same stretch of Chobe from the river and from the bush.",
+      "art": "chobe",
+      "pin": [
+        269,
+        166
+      ],
+      "label": [
+        164,
+        120
+      ],
+      "map": "Chobe",
+      "paragraphs": [
+        "I can already tell y’all which picture I want to bring back from Botswana. An elephant walking down to the Chobe River with a little one trying to keep up. If they get close enough to see their reflections, even better.",
+        "I’ll spend part of the day looking for wildlife from a boat, then trade the water for a game drive. I’m curious how much I’ll spot once somebody shows me what to look for in the grass."
+      ],
+      "summary": "A Chobe River boat safari and a game drive from Kasane",
+      "key": "chobe"
+    }
+  ],
+  "gallery": [
+    {
+      "art": "jozi",
+      "caption": "Jozi at blue hour",
+      "name": "Johannesburg",
+      "alt": "Johannesburg skyline and warm windows at dusk",
+      "photo": "",
+      "placeholder": "Replace with your photo.",
+      "country": "South Africa",
+      "ideas": [
+        "get the city lights in your glasses so I can see Jozi twice.",
+        "show me if the Jozi skyline can outshine your New Year’s outfit.",
+        "find a piece of street art in Jozi that reminds you of Queens."
+      ]
+    },
+    {
+      "art": "namibia",
+      "caption": "Where the Namib meets the Atlantic",
+      "name": "Sandwich Harbour",
+      "alt": "Sand dunes between the Atlantic lagoon and the Namib Desert",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Sandwich_Harbour_01.jpg",
+      "placeholder": "Replace with your photo.",
+      "country": "Namibia",
+      "ideas": [
+        "show me your bucket hat looking out over the dunes.",
+        "catch the point where the desert meets the ocean.",
+        "show me the desert just before sunset."
+      ]
+    },
+    {
+      "art": "cape",
+      "caption": "Last light at Camps Bay",
+      "name": "Cape Town",
+      "alt": "Warm light on Lion’s Head above Camps Bay beach and the Atlantic in Cape Town",
+      "photo": "",
+      "placeholder": "Replace with your photo.",
+      "country": "South Africa",
+      "ideas": [
+        "show me your brave face on dry land before shark dive number two.",
+        "make it look like Lion’s Head is wearing your bucket hat.",
+        "catch golden hour on Clifton Beach or Camps Bay."
+      ]
+    },
+    {
+      "art": "falls",
+      "caption": "Mist above the gorge",
+      "name": "Victoria Falls",
+      "alt": "Sunlight on the long curtain of Victoria Falls and mist drifting over the gorge",
+      "photo": "",
+      "placeholder": "Replace with your photo.",
+      "country": "Zimbabwe",
+      "ideas": [
+        "show me what the mist did to that perfectly good bucket hat.",
+        "if a rainbow shows up, catch the end of it in your hat.",
+        "get a picture of the river before all that water goes over the edge."
+      ]
+    },
+    {
+      "art": "flight",
+      "caption": "Following the Zambezi from above",
+      "name": "Livingstone",
+      "alt": "An open-air microlight flying above the spray of Victoria Falls from Zambia",
+      "photo": "",
+      "placeholder": "Replace with your photo.",
+      "country": "Zambia",
+      "ideas": [
+        "give me your best pilot pose with both feet on the ground.",
+        "show me how small the bridge looks next to the gorge.",
+        "get a photo beside the microlight so I can see what you signed up for."
+      ]
+    },
+    {
+      "art": "chobe",
+      "caption": "A family at the water’s edge",
+      "name": "Chobe River",
+      "alt": "A group of elephants and a calf wading in the shallows of the Chobe River",
+      "photo": "",
+      "placeholder": "Replace with your photo.",
+      "country": "Botswana",
+      "ideas": [
+        "if the elephants come down to the river, look for the littlest one.",
+        "give me your best safari photographer pose with the lens cap on.",
+        "catch a reflection in the Chobe River before the ripples get to it."
+      ]
+    }
+  ],
+  "message": "Some of y’all ask me to send pictures before I’ve even packed. Now you get to tell me which ones. And when I get home, I’m still making everybody sit through the whole camera roll.",
+  "privacy": "Some details are kept private for safety.",
+  "throughMonth": "2027-01",
+  "tripWeekStarts": "2026-12-28"
+}
