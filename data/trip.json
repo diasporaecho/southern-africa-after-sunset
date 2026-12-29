@@ -5,8 +5,8 @@
     "South Africa",
     "Namibia",
     "Zimbabwe",
-    "Zambia",
-    "Botswana"
+    "Botswana",
+    "Zambia"
   ],
   "route": [
     {
@@ -43,7 +43,7 @@
       "area": "The Namib coast",
       "title": "Where the desert meets the sea",
       "flow": "Johannesburg to Namibia",
-      "vibe": "Four nights on the Namib Coast, where the desert rolls straight into the Atlantic. I’m here for the dunes, wildlife and golden light.",
+      "vibe": "Three nights on the Namib Coast, where the desert rolls straight into the Atlantic. I’m here for the dunes, wildlife and golden light.",
       "moment": "A guided 4×4 adventure to Sandwich Harbour, then a marine excursion near Walvis Bay.",
       "shot": "The dramatic meeting of the Namib dunes and the Atlantic.",
       "evening": "An oceanfront sunset in Swakopmund.",
@@ -71,7 +71,7 @@
       "area": "V&A Waterfront",
       "title": "Back in the cage",
       "flow": "Namibia to Cape Town",
-      "vibe": "Four nights in Cape Town: another shark cage dive, wine country, a guided morning hike and Clifton Beach.",
+      "vibe": "Five nights in Cape Town: another shark cage dive, wine country, a guided morning hike and Clifton Beach.",
       "moment": "A day in the Cape Winelands, with time to enjoy the mountains and vineyards.",
       "shot": "Lion’s Head at first light and the white sand of Clifton 4th Beach.",
       "evening": "An afternoon at Clifton Beach followed by a Camps Bay sunset.",
@@ -102,7 +102,7 @@
       "vibe": "I want to hear the Falls before I see them. On the Zimbabwe side, I’ll follow the rainforest path and stop wherever the spray opens up a view.",
       "moment": "Look for stone carvings in town and meet a local sculptor if I get the chance.",
       "shot": "A rainbow in the spray, if the sun and mist line up.",
-      "evening": "A Zambezi sunset cruise is optional if the Falls visit fits first.",
+      "evening": "SIMUNYE at Victoria Falls Theatre.",
       "wow": "Standing close enough for the sound to drown out the whole conversation.",
       "art": "falls",
       "pin": [
@@ -116,49 +116,21 @@
       "map": "Victoria Falls",
       "paragraphs": [
         "I keep thinking about the walk through the rainforest on the Zimbabwe side. How far away will I be when I first hear Victoria Falls? I’m bringing the camera, but I want to stand there for a minute and just listen.",
-        "I’ll make time for the Zimbabwe-side walk before crossing to Zambia and taking a separate day trip to Chobe. A Zambezi sunset cruise is a bonus if time allows."
+        "That evening I’ve got a ticket for SIMUNYE, The Spirit of Africa. Then I’m headed to Botswana for a day in Chobe before coming back to Zimbabwe."
       ],
-      "summary": "A rainforest walk in the spray of the Falls",
+      "summary": "The rainforest trail and an evening at SIMUNYE",
       "key": "victoria-falls"
-    },
-    {
-      "city": "Livingstone",
-      "country": "Zambia",
-      "area": "Day trip from Zimbabwe",
-      "title": "Just me and the pilot",
-      "flow": "Day trip to Livingstone, Zambia, then back to Zimbabwe",
-      "vibe": "Same waterfall, a whole new angle. I want to see the gorge from Zambia and, weather permitting, take a microlight flight over the Zambezi.",
-      "moment": "Make time for a Zambian lunch in Livingstone after the viewpoints.",
-      "shot": "The bridge framed by the two sides of the gorge.",
-      "evening": "Back on the Zimbabwe side for dinner.",
-      "wow": "Following the river from above in an open-air microlight.",
-      "art": "flight",
-      "pin": [
-        342,
-        151
-      ],
-      "label": [
-        417,
-        88
-      ],
-      "map": "Livingstone",
-      "paragraphs": [
-        "On the Zambia side I want to see the bridge from the gorge, then get a whole different perspective. If the weather holds, I’m going up in an open-air microlight out of Livingstone.",
-        "From the ground I can only see part of the Falls at once. From up there, I want to pick out the little islands in the Zambezi and follow the water right up to the drop."
-      ],
-      "summary": "The Zambian viewpoints and a microlight flight over the Falls",
-      "key": "livingstone"
     },
     {
       "city": "Chobe & Kasane",
       "country": "Botswana",
       "area": "Day safari from Victoria Falls",
       "title": "The shot I’m waiting for",
-      "flow": "Day safari from Victoria Falls, then back to Zimbabwe before the return to Johannesburg",
+      "flow": "A day in Chobe from Victoria Falls and back",
       "vibe": "One day in Botswana, two ways to look for wildlife. I’m hoping to spot elephants on the bank, hippos in the water and a fish eagle overhead.",
       "moment": "Break for lunch around Kasane between the river and the drive.",
       "shot": "An elephant’s reflection broken up by the ripples.",
-      "evening": "Back in Victoria Falls, pick out a favorite photo before heading home through Jozi.",
+      "evening": "Back in Zimbabwe, I’ll sort through the safari pictures before crossing into Zambia.",
       "wow": "Seeing the same stretch of Chobe from the river and from the bush.",
       "art": "chobe",
       "pin": [
@@ -176,6 +148,34 @@
       ],
       "summary": "A Chobe River boat safari and a game drive from Kasane",
       "key": "chobe"
+    },
+    {
+      "city": "Livingstone",
+      "country": "Zambia",
+      "area": "Overnight in Livingstone",
+      "title": "Just me and the pilot",
+      "flow": "Zimbabwe to Zambia, then back to Jozi",
+      "vibe": "Same waterfall, a whole new angle. I want to see the gorge from Zambia and, weather permitting, take a microlight flight over the Zambezi.",
+      "moment": "Make time for a Zambian lunch in Livingstone after the viewpoints.",
+      "shot": "The bridge framed by the two sides of the gorge.",
+      "evening": "One last sunset on the Zambezi before flying back to Johannesburg.",
+      "wow": "Following the river from above in an open-air microlight.",
+      "art": "flight",
+      "pin": [
+        342,
+        151
+      ],
+      "label": [
+        417,
+        88
+      ],
+      "map": "Livingstone",
+      "paragraphs": [
+        "On the Zambia side I want to see the bridge from the gorge, then get a whole different perspective. If the weather holds, I’m going up in an open-air microlight out of Livingstone.",
+        "From the ground I can only see part of the Falls at once. From up there, I want to pick out the little islands in the Zambezi and follow the water right up to the drop."
+      ],
+      "summary": "The Zambian viewpoints and a microlight flight over the Falls",
+      "key": "livingstone"
     }
   ],
   "gallery": [
@@ -236,20 +236,6 @@
       ]
     },
     {
-      "art": "flight",
-      "caption": "Following the Zambezi from above",
-      "name": "Livingstone",
-      "alt": "An open-air microlight flying above the spray of Victoria Falls from Zambia",
-      "photo": "",
-      "placeholder": "Replace with your photo.",
-      "country": "Zambia",
-      "ideas": [
-        "give me your best pilot pose with both feet on the ground.",
-        "show me how small the bridge looks next to the gorge.",
-        "get a photo beside the microlight so I can see what you signed up for."
-      ]
-    },
-    {
       "art": "chobe",
       "caption": "A family at the water’s edge",
       "name": "Chobe River",
@@ -261,6 +247,20 @@
         "if the elephants come down to the river, look for the littlest one.",
         "give me your best safari photographer pose with the lens cap on.",
         "catch a reflection in the Chobe River before the ripples get to it."
+      ]
+    },
+    {
+      "art": "flight",
+      "caption": "Following the Zambezi from above",
+      "name": "Livingstone",
+      "alt": "An open-air microlight flying above the spray of Victoria Falls from Zambia",
+      "photo": "",
+      "placeholder": "Replace with your photo.",
+      "country": "Zambia",
+      "ideas": [
+        "give me your best pilot pose with both feet on the ground.",
+        "show me how small the bridge looks next to the gorge.",
+        "get a photo beside the microlight so I can see what you signed up for."
       ]
     }
   ],
